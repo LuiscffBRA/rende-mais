@@ -1,0 +1,38 @@
+{
+  "timestamp_utc": "2026-12-08T15:32:27.137216+00:00",
+  "medallion_backend": "local_fallback",
+  "bronze_olist": {
+    "orders": 99441,
+    "order_items": 112650,
+    "products": 32951,
+    "sellers": 3095,
+    "customers": 99441,
+    "category_translation": 71
+  },
+  "bronze_weather_br_rows": 10283,
+  "bronze_weather_rn_pilot_rows": 1065,
+  "bronze_bcb_macro_months": 131,
+  "dlt": {
+    "dlt_used": true,
+    "pipeline_name": "rendemais_bcb_ingest",
+    "dataset_name": "bronze_dlt",
+    "rows_loaded": 131,
+    "load_id": "1796743942.4764638"
+  },
+  "silver_audit": {
+    "orders_raw": 99441,
+    "orders_clean": 98202,
+    "orders_rejected": 1239,
+    "items_raw": 112650,
+    "items_clean": 112101,
+    "items_rejected": 549,
+    "products_total": 32951,
+    "categories_total": 74,
+    "sellers_total": 3095,
+    "customers_total": 99441,
+    "weather_daily_rows": 10283,
+    "macro_months": 131,
+    "date_min": "2016-09-04",
+    "date_max": "2018-09-03"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "real": {
+    "policies": [
+      {
+        "policy": "regra_fixa_manual",
+        "weeks": 10,
+        "total_purchased_brl": 1781140.34,
+        "avg_inventory_brl": 485040.49,
+        "ending_inventory_brl": 701195.0,
+        "holding_cost_brl": 14866.68,
+        "lost_margin_stockout_brl": 11759.02,
+        "total_economic_cost_brl": 26625.69,
+        "osa_pct": 96.77,
+        "fill_rate_pct": 98.19,
+        "stockout_rate_pct": 3.23,
+        "orders_placed": 996
+      },
+      {
+        "policy": "baseline_leroy_set_a",
+        "weeks": 10,
+        "total_purchased_brl": 1451356.3,
+        "avg_inventory_brl": 285692.28,
+        "ending_inventory_brl": 384582.72,
+        "holding_cost_brl": 8756.58,
+        "lost_margin_stockout_brl": 12135.53,
+        "total_economic_cost_brl": 20892.11,
+        "osa_pct": 96.52,
+        "fill_rate_pct": 98.19,
+        "stockout_rate_pct": 3.48,
+        "orders_placed": 1081
+      },
+      {
+        "policy": "rendemais_full_set_b",
+        "weeks": 10,
+        "total_purchased_brl": 1486945.58,
+        "avg_inventory_brl": 325166.99,
+        "ending_inventory_brl": 428216.47,
+        "holding_cost_brl": 9966.49,
+        "lost_margin_stockout_brl": 12589.33,
+        "total_economic_cost_brl": 22555.83,
+        "osa_pct": 96.44,
+        "fill_rate_pct": 98.01,
+        "stockout_rate_pct": 3.56,
+        "orders_placed": 1078
+      }
+    ],
+    "bootstrap_savings_vs_manual": {
+      "n_bootstrap": 1000,
+      "savings_brl_point": 294194.76,
+      "savings_brl_ci95_low": 213976.03,
+      "savings_brl_ci95_high": 382225.43,
+      "savings_pct_point": 16.52,
+      "savings_pct_ci95_low": 14.68,
+      "savings_pct_ci95_high": 18.08
+    }
+  },
+  "pilot": {
+    "policies": [
+      {
+        "policy": "regra_fixa_manual",
+        "weeks": 12,
+        "total_purchased_brl": 2361593.4,
+        "avg_inventory_brl": 491931.49,
+        "ending_inventory_brl": 542406.2,
+        "holding_cost_brl": 18093.46,
+        "lost_margin_stockout_brl": 8144.1,
+        "total_economic_cost_brl": 26237.56,
+        "osa_pct": 97.08,
+        "fill_rate_pct": 99.33,
+        "stockout_rate_pct": 2.92,
+        "orders_placed": 367
+      },
+      {
+        "policy": "baseline_leroy_set_a",
+        "weeks": 12,
+        "total_purchased_brl": 2010736.4,
+        "avg_inventory_brl": 226816.31,
+        "ending_inventory_brl": 236913.7,
+        "holding_cost_brl": 8342.41,
+        "lost_margin_stockout_brl": 10824.6,
+        "total_economic_cost_brl": 19167.01,
+        "osa_pct": 96.39,
+        "fill_rate_pct": 99.19,
+        "stockout_rate_pct": 3.61,
+        "orders_placed": 563
+      },
+      {
+        "policy": "rendemais_full_set_b",
+        "weeks": 12,
+        "total_purchased_brl": 1968559.0,
+        "avg_inventory_brl": 220396.98,
+        "ending_inventory_brl": 241857.0,
+        "holding_cost_brl": 8106.3,
+        "lost_margin_stockout_brl": 25768.0,
+        "total_economic_cost_brl": 33874.3,
+        "osa_pct": 94.58,
+        "fill_rate_pct": 97.92,
+        "stockout_rate_pct": 5.42,
+        "orders_placed": 539
+      }
+    ],
+    "bootstrap_savings_vs_manual": {
+      "n_bootstrap": 1000,
+      "savings_brl_point": 393034.4,
+      "savings_brl_ci95_low": 257116.19,
+      "savings_brl_ci95_high": 558803.57,
+      "savings_pct_point": 16.64,
+      "savings_pct_ci95_low": 13.79,
+      "savings_pct_ci95_high": 19.37
+    }
+  },
+  "monte_carlo_2500": {
+    "n_scenarios": 2500,
+    "invariant_violations": 0,
+    "pct_buy": 55.84,
+    "pct_defer": 44.16,
+    "validity_alerts_triggered": 4,
+    "mean_cash_saved_per_decision_brl": 3376.03,
+    "p50_cash_saved_brl": 840.0,
+    "p90_cash_saved_brl": 9310.0,
+    "p95_cash_saved_brl": 17027.8,
+    "total_simulated_cash_saved_brl": 8440082.4
+  }
+}

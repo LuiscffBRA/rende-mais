@@ -1,0 +1,50 @@
+{
+  "indexed_skus": 60,
+  "embedding_dim": 517,
+  "qdrant_synced": false,
+  "backend": "tfidf_cosine_local",
+  "sample_cold_start_query": {
+    "query": "Suvinil Acrilica Fosco Off-White Algodao Egipcio 18L",
+    "backend": "tfidf_cosine_local",
+    "estimated_weekly_demand": 22.28,
+    "suggested_price_brl": 400.41,
+    "neighbors": [
+      {
+        "codigo_sku": "TIN-002",
+        "descricao_produto": "Suvinil Fosco Completo Gelo 18L",
+        "categoria": "Tinta Acrilica 18L",
+        "marca": "Suvinil",
+        "preco_venda_unit": 459.9,
+        "demanda_media_sem": 18.76,
+        "similaridade": 0.4188
+      },
+      {
+        "codigo_sku": "TIN-001",
+        "descricao_produto": "Suvinil Fosco Completo Branco Neve 18L",
+        "categoria": "Tinta Acrilica 18L",
+        "marca": "Suvinil",
+        "preco_venda_unit": 449.9,
+        "demanda_media_sem": 38.84,
+        "similaridade": 0.4036
+      },
+      {
+        "codigo_sku": "TIN-012",
+        "descricao_produto": "Suvinil Fosco Completo Areia 3,6L",
+        "categoria": "Tinta Acrilica 3,6L",
+        "marca": "Suvinil",
+        "preco_venda_unit": 129.9,
+        "demanda_media_sem": 12.98,
+        "similaridade": 0.2938
+      },
+      {
+        "codigo_sku": "TIN-003",
+        "descricao_produto": "Suvinil Toque de Seda Branco 18L",
+        "categoria": "Tinta Acrilica 18L",
+        "marca": "Suvinil",
+        "preco_venda_unit": 519.9,
+        "demanda_media_sem": 13.72,
+        "similaridade": 0.2896
+      }
+    ]
+  }
+}

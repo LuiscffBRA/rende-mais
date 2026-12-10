@@ -1,0 +1,64 @@
+{
+  "nodes": 15,
+  "edges": 15,
+  "neo4j_pushed": false,
+  "cypher_file": "C:\\Users\\Luis\\Desktop\\Ciencia de dados\\rende-mais\\artifacts\\metrics\\neo4j_kits_import.cypher",
+  "top_hubs": [
+    {
+      "sku": "MAS-004",
+      "name": "Coral Fundo Preparador de Paredes 18L",
+      "category": "Massa e Selador",
+      "degree": 5,
+      "centrality": 0.357
+    },
+    {
+      "sku": "ACE-009",
+      "name": "Extensor Telescopico 3m Aluminio",
+      "category": "Acessorio",
+      "degree": 4,
+      "centrality": 0.286
+    },
+    {
+      "sku": "MAS-002",
+      "name": "Suvinil Massa Acrilica Exterior 25kg",
+      "category": "Massa e Selador",
+      "degree": 4,
+      "centrality": 0.286
+    },
+    {
+      "sku": "TIN-008",
+      "name": "Suvinil Protecao Total Fachada Branco 18L",
+      "category": "Tinta Acrilica 18L",
+      "degree": 3,
+      "centrality": 0.214
+    },
+    {
+      "sku": "IMP-001",
+      "name": "Vedacit Vedapren Parede Branco 18kg",
+      "category": "Impermeabilizante",
+      "degree": 2,
+      "centrality": 0.143
+    },
+    {
+      "sku": "IMP-002",
+      "name": "Vedacit Vedapren Fast Manta Liquida 18kg",
+      "category": "Impermeabilizante",
+      "degree": 2,
+      "centrality": 0.143
+    },
+    {
+      "sku": "ACE-006",
+      "name": "Lona Plastica Preta Protecao 4x5m",
+      "category": "Acessorio",
+      "degree": 2,
+      "centrality": 0.143
+    },
+    {
+      "sku": "BAS-001",
+      "name": "Base A Tintometrica Fosco 18L",
+      "category": "Base Tintometrica",
+      "degree": 1,
+      "centrality": 0.071
+    }
+  ]
+}

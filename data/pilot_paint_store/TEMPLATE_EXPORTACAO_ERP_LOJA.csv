@@ -1,0 +1,3 @@
+data_venda,codigo_sku,descricao_produto,categoria,fornecedor,quantidade_vendida,preco_venda_unit,custo_compra_unit,estoque_atual,lote_minimo_compra,lead_time_medio_dias,dias_ate_vencimento
+2026-11-02,TIN-001,Suvinil Fosco Branco Neve 18L,Tinta Acrilica 18L,BASF/Suvinil,4,449.9,295.0,12,6,7,540
+2026-11-03,IMP-001,Vedacit Vedapren Parede 18kg,Impermeabilizante,Vedacit,2,389.9,245.0,3,4,9,320

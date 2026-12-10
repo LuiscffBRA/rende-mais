@@ -1,0 +1,49 @@
+{
+  "engine_executed": "dask_multicore",
+  "pyspark_installed": false,
+  "elapsed_seconds": 0.103,
+  "categories_processed": 74,
+  "top5_categories_revenue": [
+    {
+      "product_category_name": "beleza_saude",
+      "units": 9634,
+      "revenue_brl": 1255695.13,
+      "avg_price": 130.3399553664106,
+      "avg_freight": 18.90723167946855,
+      "avg_weight_kg": 1.0496972181855926
+    },
+    {
+      "product_category_name": "relogios_presentes",
+      "units": 5970,
+      "revenue_brl": 1198185.21,
+      "avg_price": 200.70104020100501,
+      "avg_freight": 16.76838525963149,
+      "avg_weight_kg": 0.5815634840871022
+    },
+    {
+      "product_category_name": "cama_mesa_banho",
+      "units": 11097,
+      "revenue_brl": 1035964.06,
+      "avg_price": 93.35532666486438,
+      "avg_freight": 18.421381454447147,
+      "avg_weight_kg": 2.120042925421589
+    },
+    {
+      "product_category_name": "esporte_lazer",
+      "units": 8590,
+      "revenue_brl": 979740.92,
+      "avg_price": 114.05598603026776,
+      "avg_freight": 19.693880093131547,
+      "avg_weight_kg": 1.733369848661234
+    },
+    {
+      "product_category_name": "informatica_acessorios",
+      "units": 7781,
+      "revenue_brl": 904322.02,
+      "avg_price": 116.2218249582316,
+      "avg_freight": 18.843279784089447,
+      "avg_weight_kg": 0.9019059246883433
+    }
+  ],
+  "note_cuml": "GPU local AMD RX 5700 XT (sem CUDA); cuML/RAPIDS configurado como celula opcional para Google Colab GPU T4."
+}

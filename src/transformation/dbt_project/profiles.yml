@@ -1,0 +1,7 @@
+rendemais_duckdb:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('RENDE_DUCKDB_PATH', 'data/rendemais.duckdb') }}"
+      threads: 4

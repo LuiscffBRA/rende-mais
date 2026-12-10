@@ -1,0 +1,54 @@
+{
+  "service": "rendemais_lakehouse",
+  "owner": "Luis Carlos (Cientista de Dados / Founder Rende+)",
+  "domain": "Retail Supply Chain & Demand Forecasting",
+  "classification_policy": "LGPD_Compliant — Zero dados pessoais (PII) em tabelas Gold/Piloto",
+  "lineage": [
+    {
+      "from": "api.olist_github",
+      "to": "s3://bronze/olist_*.csv",
+      "tool": "dlt_pipeline"
+    },
+    {
+      "from": "api.open_meteo",
+      "to": "s3://bronze/open_meteo_*.csv",
+      "tool": "dlt_pipeline"
+    },
+    {
+      "from": "api.bcb_sgs",
+      "to": "duckdb.bronze_dlt.bcb_macro_series",
+      "tool": "dlt"
+    },
+    {
+      "from": "s3://bronze/*",
+      "to": "s3://silver/*.parquet",
+      "tool": "python_etl"
+    },
+    {
+      "from": "duckdb.silver.*",
+      "to": "duckdb.main_dbt_gold.mart_category_week_demand",
+      "tool": "dbt-duckdb"
+    },
+    {
+      "from": "s3://silver/*.parquet",
+      "to": "s3://gold/gold_olist_demand_panel.parquet",
+      "tool": "feature_engineering"
+    },
+    {
+      "from": "s3://gold/*",
+      "to": "mlflow.RendeMais-real",
+      "tool": "train_regression"
+    },
+    {
+      "from": "mlflow.RendeMais-pilot",
+      "to": "powerbi_export/lista_compras_semanal_tintas.xlsx",
+      "tool": "trigger_level"
+    }
+  ],
+  "quality_rules": [
+    "dbt not_null + unique em order_item_pk e cat_week_pk",
+    "Zero temporal leakage verificado via pytest",
+    "Invariante MOQ/multiplo validada em 2.500 cenarios Monte Carlo",
+    "Monitoramento semanal de Data/Target Drift (PSI + KS-Test + River ADWIN)"
+  ]
+}

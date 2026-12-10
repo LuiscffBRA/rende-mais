@@ -1,0 +1,10 @@
+champion,compared_to,champ_rmse_mean,other_rmse_mean,delta_rmse,wilcoxon_stat,p_raw,p_holm,significant_0_05
+Lasso (L1),Random Forest,4.0053,4.0961,0.0907,15.0,0.1162109375,0.116211,False
+Lasso (L1),LightGBM,4.0053,4.2405,0.2352,7.0,0.0185546875,0.055664,False
+Lasso (L1),XGBoost,4.0053,4.3401,0.3347,1.0,0.001953125,0.011719,True
+Lasso (L1),MLP (Rede Neural),4.0053,4.3771,0.3718,4.0,0.0068359375,0.03418,True
+Lasso (L1),KNN Regressor,4.0053,4.6888,0.6835,0.0,0.0009765625,0.008789,True
+Lasso (L1),Ridge (L2),4.0053,4.751,0.7457,10.0,0.0419921875,0.083984,False
+Lasso (L1),Regressao Linear,4.0053,5.0973,1.0919,4.0,0.0068359375,0.03418,True
+Lasso (L1),SVR (SVM-RBF),4.0053,5.5684,1.5631,0.0,0.0009765625,0.008789,True
+Lasso (L1),Dummy (Mediana),4.0053,10.6071,6.6018,0.0,0.0009765625,0.008789,True

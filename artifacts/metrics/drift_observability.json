@@ -1,0 +1,112 @@
+{
+  "real": {
+    "ref_rows": 23696,
+    "cur_rows": 3650,
+    "features_monitored": 14,
+    "severe_drift_count": 5,
+    "warning_count": 3,
+    "stable_count": 6,
+    "top_drifted": [
+      {
+        "feature": "selic_annual_pct",
+        "ref_mean": 8.825,
+        "cur_mean": 6.4,
+        "psi": 8.4565,
+        "ks_stat": 0.9076,
+        "ks_p_value": 0.0,
+        "status": "DRIFT_SEVERO"
+      },
+      {
+        "feature": "incc_lag1_pct",
+        "ref_mean": 0.305,
+        "cur_mean": 0.714,
+        "psi": 5.4779,
+        "ks_stat": 0.6273,
+        "ks_p_value": 0.0,
+        "status": "DRIFT_SEVERO"
+      },
+      {
+        "feature": "temp_mean_c",
+        "ref_mean": 21.825,
+        "cur_mean": 19.29,
+        "psi": 0.7627,
+        "ks_stat": 0.3207,
+        "ks_p_value": 7.533286487832315e-290,
+        "status": "DRIFT_SEVERO"
+      },
+      {
+        "feature": "lead_time_mean",
+        "ref_mean": 14.988,
+        "cur_mean": 12.119,
+        "psi": 0.4102,
+        "ks_stat": 0.2718,
+        "ks_p_value": 6.780699729176744e-207,
+        "status": "DRIFT_SEVERO"
+      },
+      {
+        "feature": "precip_sum_mm",
+        "ref_mean": 22.368,
+        "cur_mean": 12.19,
+        "psi": 0.2939,
+        "ks_stat": 0.2224,
+        "ks_p_value": 6.173497546682946e-138,
+        "status": "DRIFT_SEVERO"
+      }
+    ]
+  },
+  "pilot": {
+    "ref_rows": 8220,
+    "cur_rows": 720,
+    "features_monitored": 14,
+    "severe_drift_count": 6,
+    "warning_count": 3,
+    "stable_count": 5,
+    "top_drifted": [
+      {
+        "feature": "selic_annual_pct",
+        "ref_mean": 13.032,
+        "cur_mean": 13.766,
+        "psi": 8.7086,
+        "ks_stat": 0.5109,
+        "ks_p_value": 5.620632858928726e-160,
+        "status": "DRIFT_SEVERO"
+      },
+      {
+        "feature": "incc_lag1_pct",
+        "ref_mean": 0.543,
+        "cur_mean": 0.393,
+        "psi": 5.387,
+        "ks_stat": 0.4872,
+        "ks_p_value": 1.2473241193299093e-144,
+        "status": "DRIFT_SEVERO"
+      },
+      {
+        "feature": "humidity_mean_pct",
+        "ref_mean": 78.055,
+        "cur_mean": 71.536,
+        "psi": 4.8971,
+        "ks_stat": 0.6758,
+        "ks_p_value": 6.064028666421187e-296,
+        "status": "DRIFT_SEVERO"
+      },
+      {
+        "feature": "temp_mean_c",
+        "ref_mean": 26.118,
+        "cur_mean": 27.296,
+        "psi": 4.1516,
+        "ks_stat": 0.4884,
+        "ks_p_value": 2.14567223310909e-145,
+        "status": "DRIFT_SEVERO"
+      },
+      {
+        "feature": "drying_index",
+        "ref_mean": 0.151,
+        "cur_mean": 0.209,
+        "psi": 4.0534,
+        "ks_stat": 0.5839,
+        "ks_p_value": 2.2122787635935396e-213,
+        "status": "DRIFT_SEVERO"
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<style>
+  * { box-sizing: border-box; font-family: 'Segoe UI', system-ui, sans-serif; }
+  body { margin: 0; padding: 12px; background: #f8fafc; color: #0f172a; }
+  .card { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 14px; padding: 18px; box-shadow: 0 2px 10px rgba(15,61,94,0.06); }
+  .hdr { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; border-bottom: 1px solid #e2e8f0; padding-bottom: 10px; margin-bottom: 14px; }
+  .badge { background: #e6f6f4; color: #0f766e; font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 999px; border: 1px solid #99f6e4; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 10px; }
+  label { display: flex; flex-direction: column; font-size: 12px; color: #334155; font-weight: 600; gap: 4px; }
+  input { padding: 6px 8px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 13px; }
+  .out { margin-top: 16px; display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; }
+  .kpi { background: #0F3D5E; color: #fff; border-radius: 10px; padding: 12px; }
+  .kpi.accent { background: #F26419; }
+  .kpi.ok { background: #1B998B; }
+  .kpi small { display: block; font-size: 11px; opacity: 0.85; }
+  .kpi strong { font-size: 21px; }
+  .meta { margin-top: 10px; font-size: 11.5px; color: #475569; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="hdr">
+    <div><strong style="color:#0F3D5E;font-size:15px;">Rende+ WebML — Calculadora Edge de Recompra</strong></div>
+    <span class="badge">100% OFFLINE NO BROWSER · ZERO SERVIDOR · 1046 bytes</span>
+  </div>
+  <div class="grid">
+    <label>Venda semana passada (un)<input id="f0" type="number" value="24" min="0" step="1"/></label>
+    <label>Media 4 semanas (un)<input id="f1" type="number" value="22" min="0" step="0.5"/></label>
+    <label>Media 8 semanas (un)<input id="f2" type="number" value="20" min="0" step="0.5"/></label>
+    <label>Preco unitario (R$)<input id="f3" type="number" value="449.9" min="1" step="5"/></label>
+    <label>Chuva prevista (mm/sem)<input id="f4" type="number" value="8" min="0" step="2"/></label>
+    <label>Chuva sem. anterior (mm)<input id="f5" type="number" value="25" min="0" step="2"/></label>
+    <label>Umidade media (%)<input id="f6" type="number" value="72" min="20" max="100" step="1"/></label>
+    <label>Estoque atual (un)<input id="stk" type="number" value="18" min="0" step="1"/></label>
+    <label>Lote minimo MOQ (un)<input id="moq" type="number" value="6" min="1" step="1"/></label>
+    <label>Lead time fornecedor (dias)<input id="lt" type="number" value="7" min="1" step="1"/></label>
+  </div>
+  <div class="out">
+    <div class="kpi"><small>Demanda Prevista (ŷ)</small><strong id="o_yhat">—</strong></div>
+    <div class="kpi"><small>Trigger Level (Gatilho)</small><strong id="o_tl">—</strong></div>
+    <div class="kpi accent" id="box_dec"><small>Decisao Rende+ (MOQ)</small><strong id="o_dec">—</strong></div>
+    <div class="kpi ok"><small>Latencia WebML Local</small><strong id="o_ms">—</strong></div>
+  </div>
+  <div class="meta">Pesos treinados em Python (Hold-Out R² = 0.614 | RMSE = 22.41) e executados nativamente via JavaScript/Tensor dot-product no dispositivo do lojista.</div>
+</div>
+<script>
+const MODEL = {"model_name": "Rende+ WebML Edge Regressor (Ridge log1p -> JS/TF.js)", "features": ["units_lag_1", "units_ma_4", "units_ma_8", "avg_price", "precip_sum_mm", "precip_lag_1w", "humidity_mean_pct", "temp_mean_c", "payday_pulse", "is_year_end", "cross_sell_momentum", "incc_lag1_pct"], "mean": [2.473431, 2.664211, 2.698789, 4.801077, 2.746259, 2.740388, 4.36747, 3.301697, 0.400471, 0.098513, 0.68227, 0.414164], "scale": [1.332924, 1.092377, 1.048001, 1.100676, 1.029286, 1.024808, 0.067838, 0.03628, 0.24257, 0.242031, 0.138783, 0.1542], "coef": [0.025668, 0.131475, 0.875719, -0.050871, -0.168624, 0.111033, -0.002396, -0.040098, 0.04026, 0.024899, 0.047674, 0.007094], "intercept": 2.472688, "holdout_rmse": 22.413, "holdout_r2": 0.6144, "size_bytes": 1046};
+function runInference() {
+  const t0 = performance.now();
+  const x = [
+    +document.getElementById('f0').value || 0,
+    +document.getElementById('f1').value || 0,
+    +document.getElementById('f2').value || 0,
+    +document.getElementById('f3').value || 100,
+    +document.getElementById('f4').value || 0,
+    +document.getElementById('f5').value || 0,
+    +document.getElementById('f6').value || 70,
+    27.5,  // temp_mean_c media Natal/RN
+    0.6,   // payday_pulse
+    0,     // is_year_end
+    1.04,  // cross_sell_momentum
+    0.45   // incc_lag1_pct
+  ];
+  let z = MODEL.intercept;
+  for (let i = 0; i < x.length; i++) {
+    const lx = Math.sign(x[i]) * Math.log1p(Math.abs(x[i]));
+    z += MODEL.coef[i] * ((lx - MODEL.mean[i]) / (MODEL.scale[i] || 1));
+  }
+  const yhat = Math.max(0, Math.expm1(Math.min(Math.max(z, -2), 8.5)));
+  const ltWeeks = Math.max(1, +document.getElementById('lt').value || 7) / 7.0;
+  const stk = Math.max(0, +document.getElementById('stk').value || 0);
+  const moq = Math.max(1, +document.getElementById('moq').value || 1);
+  const sigma = Math.max(1.2, yhat * 0.24);
+  const ss = 1.45 * sigma * Math.sqrt(ltWeeks);
+  const tl = yhat * ltWeeks + ss;
+  const deficit = tl - stk;
+  let qty = 0;
+  if (deficit > 0.25 * moq) {
+    qty = Math.ceil(deficit / moq) * moq;
+  }
+  const dt = performance.now() - t0;
+  document.getElementById('o_yhat').textContent = yhat.toFixed(1) + ' un/sem';
+  document.getElementById('o_tl').textContent = tl.toFixed(1) + ' un';
+  const box = document.getElementById('box_dec');
+  if (qty > 0) {
+    box.style.background = '#F26419';
+    document.getElementById('o_dec').textContent = 'COMPRAR ' + qty + ' un';
+  } else {
+    box.style.background = '#1B998B';
+    document.getElementById('o_dec').textContent = 'ADIAR COMPRA';
+  }
+  document.getElementById('o_ms').textContent = dt.toFixed(3) + ' ms';
+}
+document.querySelectorAll('input').forEach(el => el.addEventListener('input', runInference));
+runInference();
+</script>
+</body>
+</html>

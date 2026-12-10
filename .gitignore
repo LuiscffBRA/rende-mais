@@ -1,0 +1,31 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Env & secrets
+.env
+
+# Runtime data / heavy caches (mantenha template piloto versionado)
+mlruns/
+mlartifacts/
+*.duckdb.wal
+.ipynb_checkpoints/
+data/bronze/*.csv
+data/bronze/*.json
+data/silver/*.parquet
+data/gold/*.parquet
+!data/gold/gold_pilot_paint_panel.parquet
+data/rendemais.duckdb
+data/rendemais.db
+!data/pilot_paint_store/*.csv
+
+# dbt build caches
+src/transformation/dbt_project/target/
+src/transformation/dbt_project/logs/
+src/transformation/dbt_project/dbt_packages/
+
+# Docker volumes
+.docker_data/

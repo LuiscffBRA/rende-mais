@@ -1,0 +1,136 @@
+{
+  "real": {
+    "dataset": "real",
+    "share_public_leroy_pct": 14.15,
+    "share_secret_rendemais_pct": 85.85,
+    "top10": [
+      {
+        "feature": "units_ewm_12",
+        "origin": "Secreta (Rende+)",
+        "mean_abs_shap": 0.35336,
+        "share_pct": 38.56
+      },
+      {
+        "feature": "units_expanding_mean",
+        "origin": "Secreta (Rende+)",
+        "mean_abs_shap": 0.11436,
+        "share_pct": 12.48
+      },
+      {
+        "feature": "units_ewm_3",
+        "origin": "Secreta (Rende+)",
+        "mean_abs_shap": 0.07729,
+        "share_pct": 8.43
+      },
+      {
+        "feature": "units_ma_8",
+        "origin": "Publica (Leroy/RELEX)",
+        "mean_abs_shap": 0.03132,
+        "share_pct": 3.42
+      },
+      {
+        "feature": "units_median_8",
+        "origin": "Secreta (Rende+)",
+        "mean_abs_shap": 0.02881,
+        "share_pct": 3.14
+      },
+      {
+        "feature": "adi_weeks",
+        "origin": "Secreta (Rende+)",
+        "mean_abs_shap": 0.02844,
+        "share_pct": 3.1
+      },
+      {
+        "feature": "ipca_lag1_pct",
+        "origin": "Secreta (Rende+)",
+        "mean_abs_shap": 0.02557,
+        "share_pct": 2.79
+      },
+      {
+        "feature": "week_of_year",
+        "origin": "Publica (Leroy/RELEX)",
+        "mean_abs_shap": 0.02033,
+        "share_pct": 2.22
+      },
+      {
+        "feature": "week_cos",
+        "origin": "Secreta (Rende+)",
+        "mean_abs_shap": 0.01542,
+        "share_pct": 1.68
+      },
+      {
+        "feature": "units_lag_1",
+        "origin": "Publica (Leroy/RELEX)",
+        "mean_abs_shap": 0.01237,
+        "share_pct": 1.35
+      }
+    ]
+  },
+  "pilot": {
+    "dataset": "pilot",
+    "share_public_leroy_pct": 19.14,
+    "share_secret_rendemais_pct": 80.91,
+    "top10": [
+      {
+        "feature": "units_expanding_mean",
+        "origin": "Secreta (Rende+)",
+        "mean_abs_shap": 0.66452,
+        "share_pct": 41.58
+      },
+      {
+        "feature": "units_ewm_12",
+        "origin": "Secreta (Rende+)",
+        "mean_abs_shap": 0.14589,
+        "share_pct": 9.13
+      },
+      {
+        "feature": "precip_sum_mm",
+        "origin": "Publica (Leroy/RELEX)",
+        "mean_abs_shap": 0.06053,
+        "share_pct": 3.79
+      },
+      {
+        "feature": "humidity_mean_pct",
+        "origin": "Secreta (Rende+)",
+        "mean_abs_shap": 0.03785,
+        "share_pct": 2.37
+      },
+      {
+        "feature": "units_ma_8",
+        "origin": "Publica (Leroy/RELEX)",
+        "mean_abs_shap": 0.03781,
+        "share_pct": 2.37
+      },
+      {
+        "feature": "lead_time_mean",
+        "origin": "Publica (Leroy/RELEX)",
+        "mean_abs_shap": 0.03674,
+        "share_pct": 2.3
+      },
+      {
+        "feature": "late_delivery_rate",
+        "origin": "Secreta (Rende+)",
+        "mean_abs_shap": 0.03653,
+        "share_pct": 2.29
+      },
+      {
+        "feature": "drying_index",
+        "origin": "Secreta (Rende+)",
+        "mean_abs_shap": 0.03581,
+        "share_pct": 2.24
+      },
+      {
+        "feature": "units_ma_4",
+        "origin": "Publica (Leroy/RELEX)",
+        "mean_abs_shap": 0.02834,
+        "share_pct": 1.77
+      },
+      {
+        "feature": "post_rain_x_waterproof",
+        "origin": "Secreta (Rende+)",
+        "mean_abs_shap": 0.02719,
+        "share_pct": 1.7
+      }
+    ]
+  }
+}

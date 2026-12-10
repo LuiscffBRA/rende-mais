@@ -1,0 +1,8 @@
+{
+  "weights_json": "C:\\Users\\Luis\\Desktop\\Ciencia de dados\\rende-mais\\artifacts\\webml\\rendemais_webml_weights.json",
+  "size_bytes": 1046,
+  "holdout_rmse": 22.413,
+  "holdout_r2": 0.6144,
+  "onnx_exported": false,
+  "html_widget": "C:\\Users\\Luis\\Desktop\\Ciencia de dados\\rende-mais\\artifacts\\webml\\webml_calculator.html"
+}

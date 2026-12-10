@@ -1,0 +1,63 @@
+{
+  "darts_installed": false,
+  "series": {
+    "real_olist_total": {
+      "horizon_weeks": 10,
+      "models": [
+        {
+          "model": "Theta Model (Sazonal)",
+          "rmse": 392.72,
+          "mae": 320.69,
+          "wmape_pct": 19.38
+        },
+        {
+          "model": "Holt-Winters ETS (Damped)",
+          "rmse": 393.29,
+          "mae": 330.6,
+          "wmape_pct": 19.98
+        },
+        {
+          "model": "Rende+ Bottom-Up (Regressao)",
+          "rmse": 392.09,
+          "mae": 334.28,
+          "wmape_pct": 20.21
+        },
+        {
+          "model": "Media Movel 4s (Baseline)",
+          "rmse": 477.07,
+          "mae": 413.5,
+          "wmape_pct": 24.99
+        }
+      ]
+    },
+    "pilot_paint_total": {
+      "horizon_weeks": 12,
+      "models": [
+        {
+          "model": "Holt-Winters ETS (Damped)",
+          "rmse": 311.83,
+          "mae": 232.77,
+          "wmape_pct": 11.49
+        },
+        {
+          "model": "Theta Model (Sazonal)",
+          "rmse": 495.43,
+          "mae": 444.44,
+          "wmape_pct": 21.95
+        },
+        {
+          "model": "Rende+ Bottom-Up (Regressao)",
+          "rmse": 494.7,
+          "mae": 447.76,
+          "wmape_pct": 22.11
+        },
+        {
+          "model": "Media Movel 4s (Baseline)",
+          "rmse": 533.71,
+          "mae": 485.75,
+          "wmape_pct": 23.98
+        }
+      ]
+    }
+  }
+}

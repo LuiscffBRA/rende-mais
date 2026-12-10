@@ -1,0 +1,15 @@
+streamlit==1.68.0
+pandas==3.1.2
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1
+lightgbm==4.7.0
+joblib==1.6.0
+shap==0.54.1
+plotly==7.2.0
+matplotlib==3.11.2
+pillow==13.0.0
+openpyxl==3.1.5
+pyarrow==26.0.1
+rapidfuzz==3.14.7
+python-dotenv==1.2.4

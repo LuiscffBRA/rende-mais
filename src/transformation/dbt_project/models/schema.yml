@@ -1,0 +1,41 @@
+version: 2
+
+sources:
+  - name: silver
+    schema: silver
+    tables:
+      - name: orders
+      - name: order_items
+      - name: products
+      - name: customers
+      - name: sellers
+      - name: weather_daily
+      - name: macro_monthly
+
+models:
+  - name: stg_orders_enriched
+    description: "Itens de pedidos Olist limpos e enriquecidos com categoria, UF e lead time real."
+    columns:
+      - name: order_item_pk
+        tests:
+          - not_null
+          - unique
+      - name: price
+        tests:
+          - not_null
+      - name: product_category_name
+        tests:
+          - not_null
+  - name: mart_category_week_demand
+    description: "Data Mart Gold: demanda semanal agregada por categoria e macro-UF."
+    columns:
+      - name: cat_week_pk
+        tests:
+          - not_null
+          - unique
+      - name: units_sold
+        tests:
+          - not_null
+      - name: revenue_brl
+        tests:
+          - not_null

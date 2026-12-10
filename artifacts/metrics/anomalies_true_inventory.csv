@@ -1,0 +1,101 @@
+week_start,series_id,descricao_produto,category,units_sold,units_ma_4,anomaly_flag,anomaly_score,ratio_vs_ma4,tipo_alerta
+2025-11-17,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,196,176.0,True,0.7358,1.11,Desvio Sazonal/Preco
+2025-11-10,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,221,140.75,True,0.7356,1.57,Desvio Sazonal/Preco
+2025-11-24,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,170,204.75,True,0.7273,0.83,Desvio Sazonal/Preco
+2024-12-02,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,188,181.25,True,0.727,1.04,Desvio Sazonal/Preco
+2024-07-15,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,209,137.5,True,0.7249,1.52,Desvio Sazonal/Preco
+2026-11-16,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,179,201.5,True,0.7192,0.89,Desvio Sazonal/Preco
+2024-12-23,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,200,170.75,True,0.7167,1.17,Desvio Sazonal/Preco
+2026-10-19,ACE-004,Lixa Massa Parede 220 (Pct 10un),Acessorio,187,142.25,True,0.7061,1.31,Desvio Sazonal/Preco
+2024-02-26,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,75,129.25,True,0.7052,0.58,Desvio Sazonal/Preco
+2024-02-19,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,206,103.5,True,0.7046,1.99,Pico de Obra / Compra Atipica
+2026-10-12,ACE-004,Lixa Massa Parede 220 (Pct 10un),Acessorio,202,133.75,True,0.6963,1.51,Desvio Sazonal/Preco
+2026-11-30,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,152,191.75,True,0.6933,0.79,Desvio Sazonal/Preco
+2024-11-25,ACE-003,Trincha Media 2 Polegadas Tigre,Acessorio,164,155.0,True,0.6911,1.06,Desvio Sazonal/Preco
+2026-11-23,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,142,215.0,True,0.6911,0.66,Desvio Sazonal/Preco
+2024-11-04,ACE-003,Trincha Media 2 Polegadas Tigre,Acessorio,253,125.75,True,0.685,2.01,Pico de Obra / Compra Atipica
+2025-12-01,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,141,235.5,True,0.6847,0.6,Desvio Sazonal/Preco
+2026-11-09,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,96,221.75,True,0.6841,0.43,Desvio Sazonal/Preco
+2024-12-02,ACE-003,Trincha Media 2 Polegadas Tigre,Acessorio,150,146.75,True,0.6834,1.02,Desvio Sazonal/Preco
+2025-08-25,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,120,147.25,True,0.6811,0.82,Desvio Sazonal/Preco
+2025-08-18,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,50,161.25,True,0.6804,0.31,Desvio Sazonal/Preco
+2026-11-02,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,350,181.5,True,0.6803,1.93,Pico de Obra / Compra Atipica
+2026-06-15,ACE-004,Lixa Massa Parede 220 (Pct 10un),Acessorio,188,99.25,True,0.6793,1.89,Pico de Obra / Compra Atipica
+2025-11-17,ACE-003,Trincha Media 2 Polegadas Tigre,Acessorio,169,126.25,True,0.6762,1.34,Desvio Sazonal/Preco
+2025-09-01,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,119,148.5,True,0.6757,0.8,Desvio Sazonal/Preco
+2026-11-02,ACE-004,Lixa Massa Parede 220 (Pct 10un),Acessorio,162,163.25,True,0.6751,0.99,Desvio Sazonal/Preco
+2025-11-10,ACE-004,Lixa Massa Parede 220 (Pct 10un),Acessorio,74,136.25,True,0.6739,0.54,Desvio Sazonal/Preco
+2024-02-05,ACE-003,Trincha Media 2 Polegadas Tigre,Acessorio,124,161.75,True,0.673,0.77,Desvio Sazonal/Preco
+2024-07-22,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,114,177.5,True,0.6723,0.64,Desvio Sazonal/Preco
+2026-07-20,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,66,90.0,True,0.6722,0.73,Desvio Sazonal/Preco
+2024-09-16,ACE-004,Lixa Massa Parede 220 (Pct 10un),Acessorio,98,128.25,True,0.6715,0.76,Desvio Sazonal/Preco
+2024-01-29,ACE-003,Trincha Media 2 Polegadas Tigre,Acessorio,128,140.5,True,0.67,0.91,Desvio Sazonal/Preco
+2026-04-27,TIN-001,Suvinil Fosco Completo Branco Neve 18L,Tinta Acrilica 18L,6,48.75,True,0.6686,0.12,Desvio Sazonal/Preco
+2025-11-17,ACE-004,Lixa Massa Parede 220 (Pct 10un),Acessorio,145,132.0,True,0.6677,1.1,Desvio Sazonal/Preco
+2025-12-08,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,252,182.0,True,0.6666,1.38,Desvio Sazonal/Preco
+2025-11-03,ACE-004,Lixa Massa Parede 220 (Pct 10un),Acessorio,266,118.75,True,0.6661,2.24,Pico de Obra / Compra Atipica
+2024-11-18,ACE-003,Trincha Media 2 Polegadas Tigre,Acessorio,118,152.75,True,0.6659,0.77,Desvio Sazonal/Preco
+2025-02-03,SPR-001,Spray Uso Geral Preto Fosco 400ml,Spray e Reparo,89,68.25,True,0.6658,1.3,Desvio Sazonal/Preco
+2025-11-03,ACE-003,Trincha Media 2 Polegadas Tigre,Acessorio,147,122.75,True,0.6652,1.2,Desvio Sazonal/Preco
+2026-06-08,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,87,121.5,True,0.6637,0.72,Desvio Sazonal/Preco
+2025-12-22,ACE-004,Lixa Massa Parede 220 (Pct 10un),Acessorio,150,124.0,True,0.662,1.21,Desvio Sazonal/Preco
+2025-09-08,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,115,155.5,True,0.6619,0.74,Desvio Sazonal/Preco
+2026-10-26,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,235,151.5,True,0.6618,1.55,Desvio Sazonal/Preco
+2025-02-17,TIN-004,Coral Rende Muito Branco Fosco 18L,Tinta Acrilica 18L,135,64.25,True,0.6614,2.1,Pico de Obra / Compra Atipica
+2024-11-18,ACE-004,Lixa Massa Parede 220 (Pct 10un),Acessorio,213,127.5,True,0.6608,1.67,Desvio Sazonal/Preco
+2024-12-09,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,118,198.25,True,0.6606,0.6,Desvio Sazonal/Preco
+2024-11-25,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,321,117.0,True,0.66,2.74,Pico de Obra / Compra Atipica
+2026-09-21,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,166,132.0,True,0.6575,1.26,Desvio Sazonal/Preco
+2026-11-16,SPR-002,Spray Uso Geral Branco Brilhante 400ml,Spray e Reparo,172,128.5,True,0.6567,1.34,Desvio Sazonal/Preco
+2024-08-05,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,112,174.5,True,0.6554,0.64,Desvio Sazonal/Preco
+2025-10-06,ACE-004,Lixa Massa Parede 220 (Pct 10un),Acessorio,196,99.75,True,0.6549,1.96,Pico de Obra / Compra Atipica
+2024-11-25,ACE-004,Lixa Massa Parede 220 (Pct 10un),Acessorio,114,158.0,True,0.6547,0.72,Desvio Sazonal/Preco
+2025-12-15,SOL-001,Aguarras Mineral 900ml,Solvente,142,120.75,True,0.6532,1.18,Desvio Sazonal/Preco
+2026-10-12,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,177,166.5,True,0.6526,1.06,Desvio Sazonal/Preco
+2025-12-29,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,136,149.0,True,0.6523,0.91,Desvio Sazonal/Preco
+2026-06-22,ACE-004,Lixa Massa Parede 220 (Pct 10un),Acessorio,116,103.0,True,0.6519,1.13,Desvio Sazonal/Preco
+2026-04-27,IMP-001,Vedacit Vedapren Parede Branco 18kg,Impermeabilizante,51,29.75,True,0.6506,1.71,Desvio Sazonal/Preco
+2024-10-07,ACE-004,Lixa Massa Parede 220 (Pct 10un),Acessorio,130,126.0,True,0.6503,1.03,Desvio Sazonal/Preco
+2024-09-30,ACE-003,Trincha Media 2 Polegadas Tigre,Acessorio,167,118.5,True,0.65,1.41,Desvio Sazonal/Preco
+2025-11-24,ACE-004,Lixa Massa Parede 220 (Pct 10un),Acessorio,96,141.0,True,0.6498,0.68,Desvio Sazonal/Preco
+2024-10-28,ACE-003,Trincha Media 2 Polegadas Tigre,Acessorio,197,118.25,True,0.6488,1.67,Desvio Sazonal/Preco
+2025-02-03,ACE-003,Trincha Media 2 Polegadas Tigre,Acessorio,106,103.0,True,0.6483,1.03,Desvio Sazonal/Preco
+2025-12-08,ACE-003,Trincha Media 2 Polegadas Tigre,Acessorio,193,106.0,True,0.6483,1.82,Pico de Obra / Compra Atipica
+2024-12-30,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,141,140.5,True,0.6478,1.0,Desvio Sazonal/Preco
+2026-10-26,TIN-004,Coral Rende Muito Branco Fosco 18L,Tinta Acrilica 18L,103,74.25,True,0.6473,1.39,Desvio Sazonal/Preco
+2026-10-05,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,189,152.0,True,0.6435,1.24,Desvio Sazonal/Preco
+2025-02-03,ACE-002,Cabo Suporte Gaiola Rolo 23cm,Acessorio,36,58.75,True,0.6428,0.61,Desvio Sazonal/Preco
+2024-11-11,ACE-003,Trincha Media 2 Polegadas Tigre,Acessorio,52,176.75,True,0.6423,0.29,Desvio Sazonal/Preco
+2025-12-15,TIN-004,Coral Rende Muito Branco Fosco 18L,Tinta Acrilica 18L,138,105.25,True,0.6411,1.31,Desvio Sazonal/Preco
+2025-11-03,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,355,70.5,True,0.641,5.03,Pico de Obra / Compra Atipica
+2024-07-29,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,79,184.0,True,0.6399,0.43,Desvio Sazonal/Preco
+2026-06-01,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,186,86.5,True,0.6382,2.15,Pico de Obra / Compra Atipica
+2024-11-11,ACE-004,Lixa Massa Parede 220 (Pct 10un),Acessorio,109,110.25,True,0.6378,0.99,Desvio Sazonal/Preco
+2025-02-03,TIN-004,Coral Rende Muito Branco Fosco 18L,Tinta Acrilica 18L,14,84.0,True,0.6371,0.17,Desvio Sazonal/Preco
+2026-01-19,ACE-003,Trincha Media 2 Polegadas Tigre,Acessorio,141,101.5,True,0.6369,1.39,Desvio Sazonal/Preco
+2025-12-15,ACE-003,Trincha Media 2 Polegadas Tigre,Acessorio,133,133.25,True,0.6369,1.0,Desvio Sazonal/Preco
+2025-12-01,ACE-004,Lixa Massa Parede 220 (Pct 10un),Acessorio,105,145.25,True,0.6368,0.72,Desvio Sazonal/Preco
+2024-12-16,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,56,196.0,True,0.6364,0.29,Desvio Sazonal/Preco
+2026-09-14,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,196,108.0,True,0.6361,1.81,Pico de Obra / Compra Atipica
+2025-10-13,ACE-004,Lixa Massa Parede 220 (Pct 10un),Acessorio,91,122.75,True,0.6361,0.74,Desvio Sazonal/Preco
+2026-01-12,ACE-001,Rolo de La Antigota Atlas 23cm,Acessorio,151,124.75,True,0.6353,1.21,Desvio Sazonal/Preco
+2026-11-23,MAS-001,Coral Massa Corrida PVA 25kg,Massa e Selador,114,104.75,True,0.6348,1.09,Desvio Sazonal/Preco
+2025-02-10,ACE-003,Trincha Media 2 Polegadas Tigre,Acessorio,172,104.0,True,0.6342,1.65,Desvio Sazonal/Preco
+2025-10-27,ACE-003,Trincha Media 2 Polegadas Tigre,Acessorio,45,125.25,True,0.6338,0.36,Desvio Sazonal/Preco
+2026-11-09,SPR-002,Spray Uso Geral Branco Brilhante 400ml,Spray e Reparo,183,99.5,True,0.6322,1.84,Pico de Obra / Compra Atipica
+2025-12-08,SOL-001,Aguarras Mineral 900ml,Solvente,128,102.25,True,0.6317,1.25,Desvio Sazonal/Preco
+2024-12-02,TIN-001,Suvinil Fosco Completo Branco Neve 18L,Tinta Acrilica 18L,129,70.25,True,0.6317,1.84,Pico de Obra / Compra Atipica
+2025-03-31,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,99,88.25,True,0.6313,1.12,Desvio Sazonal/Preco
+2026-10-05,ACE-004,Lixa Massa Parede 220 (Pct 10un),Acessorio,209,105.5,True,0.6306,1.98,Pico de Obra / Compra Atipica
+2025-06-16,TIN-004,Coral Rende Muito Branco Fosco 18L,Tinta Acrilica 18L,13,46.5,True,0.6305,0.28,Desvio Sazonal/Preco
+2024-07-08,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,296,71.0,True,0.6298,4.16,Pico de Obra / Compra Atipica
+2026-11-30,TIN-011,"Suvinil Fosco Completo Branco Neve 3,6L","Tinta Acrilica 3,6L",152,85.25,True,0.6295,1.78,Desvio Sazonal/Preco
+2025-02-24,TIN-004,Coral Rende Muito Branco Fosco 18L,Tinta Acrilica 18L,26,62.0,True,0.6294,0.42,Desvio Sazonal/Preco
+2025-11-10,ACE-003,Trincha Media 2 Polegadas Tigre,Acessorio,84,136.25,True,0.6293,0.62,Desvio Sazonal/Preco
+2026-01-05,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,103,147.75,True,0.6289,0.7,Desvio Sazonal/Preco
+2026-01-05,ACE-003,Trincha Media 2 Polegadas Tigre,Acessorio,150,133.0,True,0.6285,1.13,Desvio Sazonal/Preco
+2025-12-15,ACE-004,Lixa Massa Parede 220 (Pct 10un),Acessorio,217,106.0,True,0.6282,2.05,Pico de Obra / Compra Atipica
+2026-08-03,ACE-005,Fita Crepe Imobiliaria 48mm x 50m,Acessorio,90,115.5,True,0.6279,0.78,Desvio Sazonal/Preco
+2026-04-06,ACE-003,Trincha Media 2 Polegadas Tigre,Acessorio,77,115.5,True,0.6275,0.67,Desvio Sazonal/Preco
+2026-06-08,ACE-004,Lixa Massa Parede 220 (Pct 10un),Acessorio,16,101.0,True,0.6266,0.16,Desvio Sazonal/Preco
+2024-12-09,TIN-001,Suvinil Fosco Completo Branco Neve 18L,Tinta Acrilica 18L,54,89.75,True,0.6263,0.6,Desvio Sazonal/Preco

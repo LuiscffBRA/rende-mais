@@ -1,0 +1,61 @@
+codigo_sku,descricao_produto,marca,linha,categoria,fornecedor,volume_litros,peso_kg,custo_compra_unit,preco_venda_unit,margem_unit_brl,lote_minimo_compra,multiplo_caixa,lead_time_medio_dias,lead_time_std_dias,validade_meses,dias_ate_vencimento,estoque_atual,em_transito,kit_group,is_simulated
+TIN-001,Suvinil Fosco Completo Branco Neve 18L,Suvinil,Premium,Tinta Acrilica 18L,BASF/Suvinil,18.0,24.5,295.0,449.9,154.9,6,2,7.0,1.8,36,880,187,0,pintura_parede,True
+TIN-002,Suvinil Fosco Completo Gelo 18L,Suvinil,Premium,Tinta Acrilica 18L,BASF/Suvinil,18.0,24.5,298.0,459.9,161.9,6,2,7.0,1.8,36,974,5,0,pintura_parede,True
+TIN-003,Suvinil Toque de Seda Branco 18L,Suvinil,Premium,Tinta Acrilica 18L,BASF/Suvinil,18.0,24.0,335.0,519.9,184.9,4,2,8.0,2.2,36,554,57,0,pintura_parede,True
+TIN-004,Coral Rende Muito Branco Fosco 18L,Coral,Standard,Tinta Acrilica 18L,AkzoNobel/Coral,18.0,25.0,215.0,339.9,124.9,8,4,6.0,1.5,36,708,110,0,pintura_parede,True
+TIN-005,Coral Rende Muito Palha 18L,Coral,Standard,Tinta Acrilica 18L,AkzoNobel/Coral,18.0,25.0,220.0,349.9,129.9,8,4,6.0,1.5,36,376,94,0,pintura_parede,True
+TIN-006,Coral Rende Muito Cinza Cromo 18L,Coral,Standard,Tinta Acrilica 18L,AkzoNobel/Coral,18.0,25.0,224.0,359.9,135.9,6,2,6.5,1.9,36,855,4,0,pintura_parede,True
+TIN-007,Sherwin-Williams Metalatex Branco 18L,Sherwin-Williams,Premium,Tinta Acrilica 18L,Sherwin-Williams,18.0,24.2,310.0,479.9,169.9,6,2,9.0,2.8,36,970,60,0,pintura_fachada,True
+TIN-008,Suvinil Protecao Total Fachada Branco 18L,Suvinil,Emborrachada,Tinta Acrilica 18L,BASF/Suvinil,18.0,25.5,390.0,589.9,199.9,4,2,10.0,3.0,24,233,55,0,pintura_fachada,True
+TIN-009,Coral Sol & Chuva Branco 18L,Coral,Emborrachada,Tinta Acrilica 18L,AkzoNobel/Coral,18.0,25.2,365.0,549.9,184.9,4,2,8.0,2.4,24,211,11,0,pintura_fachada,True
+TIN-010,Tinta Economica Obra Branco 18L,Lukscolor,Economica,Tinta Acrilica 18L,Distribuidora NE,18.0,23.0,132.0,209.9,77.9,12,6,5.0,1.2,24,645,19,0,pintura_parede,True
+TIN-011,"Suvinil Fosco Completo Branco Neve 3,6L",Suvinil,Premium,"Tinta Acrilica 3,6L",BASF/Suvinil,3.6,5.1,78.0,124.9,46.9,12,4,7.0,1.8,36,345,72,0,pintura_parede,True
+TIN-012,"Suvinil Fosco Completo Areia 3,6L",Suvinil,Premium,"Tinta Acrilica 3,6L",BASF/Suvinil,3.6,5.1,80.0,129.9,49.9,8,4,7.0,1.8,36,375,23,0,pintura_parede,True
+TIN-013,"Coral Decora Matte Branco 3,6L",Coral,Super Premium,"Tinta Acrilica 3,6L",AkzoNobel/Coral,3.6,5.2,89.0,144.9,55.9,8,4,6.5,1.7,36,859,8,0,pintura_parede,True
+TIN-014,"Coral Decora Seda Preto Fosco 3,6L",Coral,Super Premium,"Tinta Acrilica 3,6L",AkzoNobel/Coral,3.6,5.0,96.0,159.9,63.9,6,2,9.0,2.6,24,558,9,0,decoracao,True
+TIN-015,Suvinil Cimento Queimado Pedra 5kg,Suvinil,Efeitos,"Tinta Acrilica 3,6L",BASF/Suvinil,3.6,5.0,105.0,179.9,74.9,6,2,11.0,3.2,18,369,5,0,decoracao,True
+TIN-016,"Coral Rende Muito Azul Profundo 3,6L",Coral,Standard,"Tinta Acrilica 3,6L",AkzoNobel/Coral,3.6,5.1,64.0,104.9,40.9,8,4,6.5,1.8,36,200,8,0,decoracao,True
+BAS-001,Base A Tintometrica Fosco 18L,Suvinil,Sistema SelfColor,Base Tintometrica,BASF/Suvinil,18.0,24.0,285.0,459.0,174.0,6,2,8.0,2.5,24,505,117,0,tintometrico,True
+BAS-002,Base B Tintometrica Fosco 18L,Suvinil,Sistema SelfColor,Base Tintometrica,BASF/Suvinil,18.0,23.5,279.0,449.0,170.0,4,2,9.0,2.9,24,432,46,0,tintometrico,True
+BAS-003,Base C Tintometrica Fosco 18L,Suvinil,Sistema SelfColor,Base Tintometrica,BASF/Suvinil,18.0,22.8,272.0,439.0,167.0,4,2,10.0,3.4,18,364,4,0,tintometrico,True
+BAS-004,"Base A Tintometrica Fosco 3,6L",Suvinil,Sistema SelfColor,Base Tintometrica,BASF/Suvinil,3.6,4.9,72.0,119.9,47.9,12,4,8.0,2.5,24,537,51,0,tintometrico,True
+BAS-005,"Base C Tintometrica Toque Seda 3,6L",Suvinil,Sistema SelfColor,Base Tintometrica,BASF/Suvinil,3.6,4.6,79.0,134.9,55.9,8,4,11.0,3.5,18,320,1,0,tintometrico,True
+BAS-006,Corante Universal Ocre 1L (Maquina),Suvinil,Sistema SelfColor,Base Tintometrica,BASF/Suvinil,1.0,1.4,58.0,99.0,41.0,6,3,12.0,3.8,12,121,9,0,tintometrico,True
+IMP-001,Vedacit Vedapren Parede Branco 18kg,Vedacit,Impermeabilizacao,Impermeabilizante,Vedacit,18.0,18.0,245.0,389.9,144.9,4,2,9.0,2.6,18,190,26,0,impermeabilizacao,True
+IMP-002,Vedacit Vedapren Fast Manta Liquida 18kg,Vedacit,Impermeabilizacao,Impermeabilizante,Vedacit,18.0,18.0,290.0,449.9,159.9,4,2,9.5,2.8,18,214,14,0,impermeabilizacao,True
+IMP-003,Quartzolit Tecplus Top Semiflexivel 18kg,Quartzolit,Impermeabilizacao,Impermeabilizante,Saint-Gobain,18.0,18.0,88.0,144.9,56.9,10,5,7.5,2.0,12,273,8,0,impermeabilizacao,True
+IMP-004,"Vedacit Aditivo Impermeabilizante 3,6L",Vedacit,Impermeabilizacao,Impermeabilizante,Vedacit,3.6,3.8,42.0,69.9,27.9,12,4,8.0,2.2,24,218,43,0,impermeabilizacao,True
+IMP-005,"Suvinil Zero Mofo Tratamento 3,6L",Suvinil,Protecao,Impermeabilizante,BASF/Suvinil,3.6,4.2,68.0,114.9,46.9,8,4,8.0,2.0,18,385,12,0,impermeabilizacao,True
+IMP-006,Manta Asfaltica Aluminizada 10m x 1m,Vedacit,Cobertura,Impermeabilizante,Vedacit,10.0,29.0,178.0,289.9,111.9,5,1,11.0,3.5,24,396,9,0,impermeabilizacao,True
+MAS-001,Coral Massa Corrida PVA 25kg,Coral,Preparacao,Massa e Selador,AkzoNobel/Coral,15.0,25.0,54.0,89.9,35.9,12,4,5.5,1.4,18,275,101,0,pintura_parede,True
+MAS-002,Suvinil Massa Acrilica Exterior 25kg,Suvinil,Preparacao,Massa e Selador,BASF/Suvinil,15.0,25.0,108.0,169.9,61.9,8,4,7.0,1.9,18,349,37,0,pintura_fachada,True
+MAS-003,Suvinil Selador Acrilico 18L,Suvinil,Preparacao,Massa e Selador,BASF/Suvinil,18.0,22.0,138.0,219.9,81.9,8,2,7.0,1.8,24,192,34,0,pintura_parede,True
+MAS-004,Coral Fundo Preparador de Paredes 18L,Coral,Preparacao,Massa e Selador,AkzoNobel/Coral,18.0,19.5,182.0,289.9,107.9,6,2,6.5,1.8,24,502,104,0,pintura_fachada,True
+MAS-005,"Massa Corrida Galao 5,8kg",Coral,Preparacao,Massa e Selador,AkzoNobel/Coral,3.6,5.8,21.0,36.9,15.9,16,4,5.5,1.4,18,408,107,0,pintura_parede,True
+MAS-006,Resina Acrilica Base Agua Pedras 18L,Hydronorth,Protecao,Massa e Selador,Distribuidora NE,18.0,18.8,228.0,359.9,131.9,4,2,10.0,3.0,18,205,2,4,pintura_fachada,True
+ESM-001,"Coralit Esmalte Sintetico Branco 3,6L",Coral,Madeira e Metal,Esmalte e Verniz,AkzoNobel/Coral,3.6,4.3,98.0,154.9,56.9,8,4,6.5,1.6,36,356,115,0,madeira_metal,True
+ESM-002,Coralit Esmalte Sintetico Preto 900ml,Coral,Madeira e Metal,Esmalte e Verniz,AkzoNobel/Coral,0.9,1.1,31.0,49.9,18.9,12,6,6.5,1.6,36,335,54,0,madeira_metal,True
+ESM-003,"Suvinil Verniz Maritimo Brilhante 3,6L",Suvinil,Madeira e Metal,Esmalte e Verniz,BASF/Suvinil,3.6,3.5,112.0,179.9,67.9,6,2,8.0,2.1,24,512,79,0,madeira_metal,True
+ESM-004,"Zarcao Fundo Anticorrosivo 3,6L",Sherwin-Williams,Madeira e Metal,Esmalte e Verniz,Sherwin-Williams,3.6,4.8,92.0,149.9,57.9,6,2,9.5,2.8,24,440,18,0,madeira_metal,True
+ESM-005,"Tinta Epoxi Piso Industrial Cinza 3,6L",Sherwin-Williams,Industrial,Esmalte e Verniz,Sherwin-Williams,3.6,4.9,185.0,299.9,114.9,4,2,12.0,4.0,12,175,1,4,industrial,True
+ESM-006,Catalisador Epoxi Bicomponent 900ml,Sherwin-Williams,Industrial,Esmalte e Verniz,Sherwin-Williams,0.9,1.0,69.0,114.9,45.9,6,2,12.0,4.0,9,77,1,6,industrial,True
+SOL-001,Aguarras Mineral 900ml,Anjo,Solventes,Solvente,Distribuidora NE,0.9,0.8,12.5,22.9,10.4,24,12,4.5,1.1,36,933,17,0,madeira_metal,True
+SOL-002,Thinner 2750 Padrao 5L,Anjo,Solventes,Solvente,Distribuidora NE,5.0,4.3,56.0,92.9,36.9,8,4,5.0,1.3,36,212,44,0,madeira_metal,True
+SOL-003,Thinner PU Automotivo 900ml,Anjo,Solventes,Solvente,Distribuidora NE,0.9,0.85,19.0,34.9,15.9,18,6,6.0,1.8,24,546,76,0,industrial,True
+ACE-001,Rolo de La Antigota Atlas 23cm,Atlas,Acessorios,Acessorio,Pinceis Atlas,0.5,0.25,14.0,27.9,13.9,24,12,6.0,1.5,60,977,141,0,pintura_parede,True
+ACE-002,Cabo Suporte Gaiola Rolo 23cm,Atlas,Acessorios,Acessorio,Pinceis Atlas,0.4,0.3,8.5,17.9,9.4,24,12,6.0,1.5,60,954,280,0,pintura_parede,True
+ACE-003,Trincha Media 2 Polegadas Tigre,Tigre,Acessorios,Acessorio,Pinceis Tigre,0.2,0.1,6.2,13.9,7.7,36,12,6.5,1.6,60,1017,148,0,pintura_parede,True
+ACE-004,Lixa Massa Parede 220 (Pct 10un),Norton,Abrasivos,Acessorio,Saint-Gobain,0.3,0.25,9.8,19.9,10.1,30,10,7.0,1.8,60,1424,98,0,pintura_parede,True
+ACE-005,Fita Crepe Imobiliaria 48mm x 50m,3M,Fitas,Acessorio,Distribuidora NE,0.3,0.22,11.2,22.9,11.7,36,12,5.0,1.2,24,424,416,0,pintura_parede,True
+ACE-006,Lona Plastica Preta Protecao 4x5m,Vonder,Protecao,Acessorio,Distribuidora NE,0.8,1.2,13.5,26.9,13.4,20,10,5.5,1.4,60,698,81,0,pintura_parede,True
+ACE-007,Desempenadeira Aco Lisa 12x25cm,Atlas,Ferramentas,Acessorio,Pinceis Atlas,0.5,0.35,18.0,34.9,16.9,12,6,6.5,1.7,60,1347,13,12,pintura_parede,True
+ACE-008,Bandeja de Pintura Grande 23cm,Atlas,Acessorios,Acessorio,Pinceis Atlas,2.5,0.4,7.5,15.9,8.4,24,12,6.0,1.5,60,373,237,0,pintura_parede,True
+ACE-009,Extensor Telescopico 3m Aluminio,Atlas,Ferramentas,Acessorio,Pinceis Atlas,1.5,0.9,48.0,84.9,36.9,6,3,8.0,2.4,60,1429,3,0,pintura_fachada,True
+ACE-010,Espatula Aco Inox 8cm,Tigre,Ferramentas,Acessorio,Pinceis Tigre,0.2,0.15,9.0,18.9,9.9,24,12,6.5,1.6,60,711,90,0,pintura_parede,True
+PIS-001,Suvinil Tinta Piso Cinza Escuro 18L,Suvinil,Pisos,Tinta Piso,BASF/Suvinil,18.0,24.8,255.0,399.9,144.9,4,2,8.0,2.2,36,942,4,4,pintura_fachada,True
+PIS-002,Coral Tinta Piso Concreto 18L,Coral,Pisos,Tinta Piso,AkzoNobel/Coral,18.0,24.5,232.0,369.9,137.9,6,2,7.0,1.9,36,987,23,0,pintura_fachada,True
+PIS-003,"Tinta Demarcacao Viaria Amarela 3,6L",Lukscolor,Sinalizacao,Tinta Piso,Distribuidora NE,3.6,5.2,84.0,139.9,55.9,6,2,10.0,3.0,18,453,20,0,industrial,True
+SPR-001,Spray Uso Geral Preto Fosco 400ml,Tekbond,Spray,Spray e Reparo,Saint-Gobain,0.4,0.38,10.5,21.9,11.4,24,6,5.5,1.4,36,446,341,0,decoracao,True
+SPR-002,Spray Uso Geral Branco Brilhante 400ml,Tekbond,Spray,Spray e Reparo,Saint-Gobain,0.4,0.38,10.5,21.9,11.4,24,6,5.5,1.4,36,493,320,0,decoracao,True
+SPR-003,Spray Alta Temperatura 600C Preto 400ml,Tekbond,Spray,Spray e Reparo,Saint-Gobain,0.4,0.4,19.5,36.9,17.4,12,6,8.0,2.5,24,269,13,0,industrial,True
+SPR-004,Spray Metalico Cobre Decorativo 400ml,ColorGin,Spray,Spray e Reparo,Sherwin-Williams,0.4,0.39,24.0,44.9,20.9,12,6,9.5,2.8,24,195,18,0,decoracao,True

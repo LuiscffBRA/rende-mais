@@ -1,0 +1,327 @@
+{
+  "kmeans_real": {
+    "tag": "real",
+    "k_selected": 4,
+    "silhouette_selected": 0.2453,
+    "k_scan": {
+      "2": {
+        "silhouette": 0.2985,
+        "inertia": 1454.9
+      },
+      "3": {
+        "silhouette": 0.2591,
+        "inertia": 1168.83
+      },
+      "4": {
+        "silhouette": 0.2453,
+        "inertia": 1025.72
+      },
+      "5": {
+        "silhouette": 0.2071,
+        "inertia": 918.19
+      },
+      "6": {
+        "silhouette": 0.2089,
+        "inertia": 822.48
+      },
+      "7": {
+        "silhouette": 0.2096,
+        "inertia": 759.56
+      }
+    },
+    "pca_variance_pct": [
+      47.92,
+      18.3
+    ],
+    "pca_total_pct": 66.22,
+    "kruskal_units": {
+      "H": 282.5155,
+      "p_value": 6.046750430940131e-61
+    },
+    "kruskal_revenue": {
+      "H": 272.4727,
+      "p_value": 9.005201698726573e-59
+    },
+    "dunn_holm_pvalues": {
+      "A — Campeoes Alto Giro": {
+        "A — Campeoes Alto Giro": 1.0,
+        "B — Giro Medio / Estavel": 0.0,
+        "C — Alto Ticket / Moderado": 0.0,
+        "D — Cauda Longa / Intermitente": 0.0
+      },
+      "B — Giro Medio / Estavel": {
+        "A — Campeoes Alto Giro": 0.0,
+        "B — Giro Medio / Estavel": 1.0,
+        "C — Alto Ticket / Moderado": 0.0,
+        "D — Cauda Longa / Intermitente": 0.0
+      },
+      "C — Alto Ticket / Moderado": {
+        "A — Campeoes Alto Giro": 0.0,
+        "B — Giro Medio / Estavel": 0.0,
+        "C — Alto Ticket / Moderado": 1.0,
+        "D — Cauda Longa / Intermitente": 0.042686
+      },
+      "D — Cauda Longa / Intermitente": {
+        "A — Campeoes Alto Giro": 0.0,
+        "B — Giro Medio / Estavel": 0.0,
+        "C — Alto Ticket / Moderado": 0.042686,
+        "D — Cauda Longa / Intermitente": 1.0
+      }
+    },
+    "profiles": [
+      {
+        "cluster_name": "A — Campeoes Alto Giro",
+        "n_series": 60,
+        "mean_units": 14.952,
+        "median_units": 10.464,
+        "mean_revenue": 137940.101,
+        "mean_price": 126.923,
+        "mean_adi": 1.085,
+        "mean_cv2": 0.229
+      },
+      {
+        "cluster_name": "B — Giro Medio / Estavel",
+        "n_series": 148,
+        "mean_units": 2.256,
+        "median_units": 1.974,
+        "mean_revenue": 20015.137,
+        "mean_price": 118.125,
+        "mean_adi": 1.572,
+        "mean_cv2": 0.32
+      },
+      {
+        "cluster_name": "C — Alto Ticket / Moderado",
+        "n_series": 51,
+        "mean_units": 0.891,
+        "median_units": 0.683,
+        "mean_revenue": 15626.153,
+        "mean_price": 278.614,
+        "mean_adi": 3.652,
+        "mean_cv2": 0.209
+      },
+      {
+        "cluster_name": "D — Cauda Longa / Intermitente",
+        "n_series": 106,
+        "mean_units": 0.607,
+        "median_units": 0.567,
+        "mean_revenue": 4366.883,
+        "mean_price": 113.889,
+        "mean_adi": 4.032,
+        "mean_cv2": 0.158
+      }
+    ]
+  },
+  "kmeans_pilot": {
+    "tag": "pilot",
+    "k_selected": 4,
+    "silhouette_selected": 0.3497,
+    "k_scan": {
+      "2": {
+        "silhouette": 0.3608,
+        "inertia": 206.84
+      },
+      "3": {
+        "silhouette": 0.3989,
+        "inertia": 122.23
+      },
+      "4": {
+        "silhouette": 0.3497,
+        "inertia": 94.47
+      },
+      "5": {
+        "silhouette": 0.3213,
+        "inertia": 80.67
+      },
+      "6": {
+        "silhouette": 0.2954,
+        "inertia": 70.74
+      },
+      "7": {
+        "silhouette": 0.2946,
+        "inertia": 64.53
+      }
+    },
+    "pca_variance_pct": [
+      57.55,
+      29.0
+    ],
+    "pca_total_pct": 86.55,
+    "kruskal_units": {
+      "H": 48.9832,
+      "p_value": 1.315214727309197e-10
+    },
+    "kruskal_revenue": {
+      "H": 42.3672,
+      "p_value": 3.3530902828462032e-09
+    },
+    "dunn_holm_pvalues": {
+      "A — Campeoes Alto Giro": {
+        "A — Campeoes Alto Giro": 1.0,
+        "B — Giro Medio / Estavel": 0.007216,
+        "C — Alto Ticket / Moderado": 0.10062,
+        "D — Cauda Longa / Intermitente": 1e-05
+      },
+      "B — Giro Medio / Estavel": {
+        "A — Campeoes Alto Giro": 0.007216,
+        "B — Giro Medio / Estavel": 1.0,
+        "C — Alto Ticket / Moderado": 1e-05,
+        "D — Cauda Longa / Intermitente": 0.10062
+      },
+      "C — Alto Ticket / Moderado": {
+        "A — Campeoes Alto Giro": 0.10062,
+        "B — Giro Medio / Estavel": 1e-05,
+        "C — Alto Ticket / Moderado": 1.0,
+        "D — Cauda Longa / Intermitente": 0.0
+      },
+      "D — Cauda Longa / Intermitente": {
+        "A — Campeoes Alto Giro": 1e-05,
+        "B — Giro Medio / Estavel": 0.10062,
+        "C — Alto Ticket / Moderado": 0.0,
+        "D — Cauda Longa / Intermitente": 1.0
+      }
+    },
+    "profiles": [
+      {
+        "cluster_name": "A — Campeoes Alto Giro",
+        "n_series": 19,
+        "mean_units": 24.677,
+        "median_units": 20.034,
+        "mean_revenue": 909537.908,
+        "mean_price": 264.09,
+        "mean_adi": 1.028,
+        "mean_cv2": 0.305
+      },
+      {
+        "cluster_name": "B — Giro Medio / Estavel",
+        "n_series": 14,
+        "mean_units": 9.239,
+        "median_units": 9.396,
+        "mean_revenue": 445181.131,
+        "mean_price": 329.487,
+        "mean_adi": 1.2,
+        "mean_cv2": 0.455
+      },
+      {
+        "cluster_name": "C — Alto Ticket / Moderado",
+        "n_series": 16,
+        "mean_units": 51.411,
+        "median_units": 48.943,
+        "mean_revenue": 192948.82,
+        "mean_price": 29.983,
+        "mean_adi": 1.021,
+        "mean_cv2": 0.248
+      },
+      {
+        "cluster_name": "D — Cauda Longa / Intermitente",
+        "n_series": 11,
+        "mean_units": 2.738,
+        "median_units": 2.268,
+        "mean_revenue": 57710.095,
+        "mean_price": 158.752,
+        "mean_adi": 1.946,
+        "mean_cv2": 0.374
+      }
+    ]
+  },
+  "apriori": {
+    "paint_pilot_orders": 2500,
+    "paint_pilot_rules_count": 30,
+    "paint_top5": [
+      {
+        "antecedent_sku": "BAS-001",
+        "antecedent_name": "Base A Tintometrica Fosco 18L",
+        "consequent_sku": "ACE-007",
+        "consequent_name": "Desempenadeira Aco Lisa 12x25cm",
+        "support": 0.0436,
+        "confidence": 0.8321,
+        "lift": 15.6402
+      },
+      {
+        "antecedent_sku": "ACE-007",
+        "antecedent_name": "Desempenadeira Aco Lisa 12x25cm",
+        "consequent_sku": "BAS-001",
+        "consequent_name": "Base A Tintometrica Fosco 18L",
+        "support": 0.0436,
+        "confidence": 0.8195,
+        "lift": 15.6402
+      },
+      {
+        "antecedent_sku": "ACE-009",
+        "antecedent_name": "Extensor Telescopico 3m Aluminio",
+        "consequent_sku": "MAS-002",
+        "consequent_name": "Suvinil Massa Acrilica Exterior 25kg",
+        "support": 0.0484,
+        "confidence": 0.8176,
+        "lift": 13.2722
+      },
+      {
+        "antecedent_sku": "MAS-002",
+        "antecedent_name": "Suvinil Massa Acrilica Exterior 25kg",
+        "consequent_sku": "ACE-009",
+        "consequent_name": "Extensor Telescopico 3m Aluminio",
+        "support": 0.0484,
+        "confidence": 0.7857,
+        "lift": 13.2722
+      },
+      {
+        "antecedent_sku": "TIN-008",
+        "antecedent_name": "Suvinil Protecao Total Fachada Branco 18L",
+        "consequent_sku": "MAS-002",
+        "consequent_name": "Suvinil Massa Acrilica Exterior 25kg",
+        "support": 0.0492,
+        "confidence": 0.8146,
+        "lift": 13.2235
+      }
+    ],
+    "olist_real_multicat_orders": 785,
+    "olist_real_rules_count": 15,
+    "olist_top5": [
+      {
+        "antecedent": "cama_mesa_banho",
+        "consequent": "casa_conforto",
+        "support": 0.0548,
+        "confidence": 0.2108,
+        "lift": 3.3093
+      },
+      {
+        "antecedent": "casa_conforto",
+        "consequent": "cama_mesa_banho",
+        "support": 0.0548,
+        "confidence": 0.86,
+        "lift": 3.3093
+      },
+      {
+        "antecedent": "brinquedos",
+        "consequent": "bebes",
+        "support": 0.0242,
+        "confidence": 0.3725,
+        "lift": 3.1446
+      },
+      {
+        "antecedent": "bebes",
+        "consequent": "brinquedos",
+        "support": 0.0242,
+        "confidence": 0.2043,
+        "lift": 3.1446
+      },
+      {
+        "antecedent": "cool_stuff",
+        "consequent": "bebes",
+        "support": 0.0255,
+        "confidence": 0.2985,
+        "lift": 2.5197
+      }
+    ]
+  },
+  "isolation_forest": {
+    "rows_evaluated": 8940,
+    "anomalies_flagged": 224,
+    "contamination_pct": 2.51,
+    "obra_spike_recall": 0.0917,
+    "breakdown": {
+      "Desvio Sazonal/Preco": 185,
+      "Pico de Obra / Compra Atipica": 38,
+      "Possivel Ruptura / Estoque Fantasma": 1
+    }
+  }
+}

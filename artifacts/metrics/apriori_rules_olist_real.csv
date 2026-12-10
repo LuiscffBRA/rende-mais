@@ -1,0 +1,16 @@
+antecedent,consequent,support,confidence,lift
+cama_mesa_banho,casa_conforto,0.0548,0.2108,3.3093
+casa_conforto,cama_mesa_banho,0.0548,0.86,3.3093
+brinquedos,bebes,0.0242,0.3725,3.1446
+bebes,brinquedos,0.0242,0.2043,3.1446
+cool_stuff,bebes,0.0255,0.2985,2.5197
+bebes,cool_stuff,0.0255,0.2151,2.5197
+beleza_saude,esporte_lazer,0.0178,0.1972,2.1498
+esporte_lazer,beleza_saude,0.0178,0.1944,2.1498
+casa_construcao,moveis_decoracao,0.0166,0.5,1.9053
+utilidades_domesticas,sem_categoria,0.0178,0.1207,1.5281
+sem_categoria,utilidades_domesticas,0.0178,0.2258,1.5281
+moveis_decoracao,cama_mesa_banho,0.0892,0.3398,1.3076
+cama_mesa_banho,moveis_decoracao,0.0892,0.3431,1.3076
+ferramentas_jardim,moveis_decoracao,0.0217,0.2329,0.8874
+moveis_decoracao,ferramentas_jardim,0.0217,0.0825,0.8874

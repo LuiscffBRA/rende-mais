@@ -1,0 +1,626 @@
+{
+  "real": {
+    "dataset": "real",
+    "normality": {
+      "raw_skew": 6.373,
+      "raw_kurtosis": 57.038,
+      "raw_shapiro_W": 0.3958,
+      "raw_shapiro_p": 7.763429682041376e-79,
+      "raw_dagostino_stat": 32417.16,
+      "raw_dagostino_p": 0.0,
+      "log1p_skew": 1.022,
+      "log1p_shapiro_W": 0.8711,
+      "log1p_shapiro_p": 1.8858032194910285e-49,
+      "log1p_dagostino_stat": 3718.39
+    },
+    "stationarity_adf": {
+      "raw_adf_stat": -1.8558,
+      "raw_p_value": 0.353133,
+      "raw_stationary_0_05": false,
+      "diff1_adf_stat": -7.477,
+      "diff1_p_value": 0.0,
+      "diff1_stationary_0_05": true
+    },
+    "top_spearman_features": [
+      {
+        "feature": "units_ewm_12",
+        "spearman_r": 0.722,
+        "spearman_p": 0.0,
+        "pearson_r": 0.9119,
+        "pearson_p": 0.0
+      },
+      {
+        "feature": "units_ma_8",
+        "spearman_r": 0.7136,
+        "spearman_p": 0.0,
+        "pearson_r": 0.9076,
+        "pearson_p": 0.0
+      },
+      {
+        "feature": "units_median_8",
+        "spearman_r": 0.709,
+        "spearman_p": 0.0,
+        "pearson_r": 0.9081,
+        "pearson_p": 0.0
+      },
+      {
+        "feature": "units_expanding_mean",
+        "spearman_r": 0.7065,
+        "spearman_p": 0.0,
+        "pearson_r": 0.8946,
+        "pearson_p": 0.0
+      },
+      {
+        "feature": "shelf_life_pressure",
+        "spearman_r": -0.7024,
+        "spearman_p": 0.0,
+        "pearson_r": -0.2963,
+        "pearson_p": 0.0
+      },
+      {
+        "feature": "moq_to_demand_ratio",
+        "spearman_r": -0.6977,
+        "spearman_p": 0.0,
+        "pearson_r": -0.3337,
+        "pearson_p": 0.0
+      },
+      {
+        "feature": "units_ma_4",
+        "spearman_r": 0.696,
+        "spearman_p": 0.0,
+        "pearson_r": 0.9002,
+        "pearson_p": 0.0
+      },
+      {
+        "feature": "units_ewm_3",
+        "spearman_r": 0.6924,
+        "spearman_p": 0.0,
+        "pearson_r": 0.9116,
+        "pearson_p": 0.0
+      },
+      {
+        "feature": "adi_weeks",
+        "spearman_r": -0.6847,
+        "spearman_p": 0.0,
+        "pearson_r": -0.2071,
+        "pearson_p": 1.5851506769693313e-262
+      },
+      {
+        "feature": "rev_ma_8",
+        "spearman_r": 0.652,
+        "spearman_p": 0.0,
+        "pearson_r": 0.8543,
+        "pearson_p": 0.0
+      }
+    ],
+    "max_vif": [
+      {
+        "feature": "units_ma_4",
+        "vif": 39.42
+      },
+      {
+        "feature": "units_ma_8",
+        "vif": 30.97
+      },
+      {
+        "feature": "units_lag_1",
+        "vif": 9.94
+      },
+      {
+        "feature": "drying_index",
+        "vif": 7.42
+      },
+      {
+        "feature": "humidity_mean_pct",
+        "vif": 6.59
+      },
+      {
+        "feature": "moq_to_demand_ratio",
+        "vif": 2.73
+      },
+      {
+        "feature": "adi_weeks",
+        "vif": 2.16
+      },
+      {
+        "feature": "precip_roll_4w",
+        "vif": 2.02
+      }
+    ],
+    "friedman_set_b": {
+      "chi2": 59.6073,
+      "p_value": 1.5957747574167806e-09,
+      "k_models": 10,
+      "n_folds": 10,
+      "nemenyi_cd_0_05": 4.2841,
+      "champion_by_rmse": "Lasso (L1)",
+      "average_ranks": {
+        "Lasso (L1)": 2.0,
+        "Random Forest": 3.0,
+        "Ridge (L2)": 3.6,
+        "LightGBM": 4.5,
+        "MLP (Rede Neural)": 5.0,
+        "XGBoost": 5.4,
+        "Regressao Linear": 6.4,
+        "KNN Regressor": 6.6,
+        "SVR (SVM-RBF)": 8.5,
+        "Dummy (Mediana)": 10.0
+      }
+    },
+    "ablation_champion": {
+      "model": "Lasso (L1)",
+      "n_weeks_paired": 45,
+      "rmse_set_a_leroy": 3.9966,
+      "rmse_set_b_full": 3.8251,
+      "rmse_reduction_pct": 4.29,
+      "wmape_set_a_pct": 45.32,
+      "wmape_set_b_pct": 44.4,
+      "wmape_gain_pp": 0.91,
+      "wilcoxon_p_weeks": 0.006862312871078302,
+      "ttest_p_weeks": 0.018474275028464684,
+      "cohens_d": 0.365,
+      "improved": true,
+      "significant_0_05": true
+    },
+    "ablation_all": [
+      {
+        "model": "Lasso (L1)",
+        "n_weeks_paired": 45,
+        "rmse_set_a_leroy": 3.9966,
+        "rmse_set_b_full": 3.8251,
+        "rmse_reduction_pct": 4.29,
+        "wmape_set_a_pct": 45.32,
+        "wmape_set_b_pct": 44.4,
+        "wmape_gain_pp": 0.91,
+        "wilcoxon_p_weeks": 0.006862312871078302,
+        "ttest_p_weeks": 0.018474275028464684,
+        "cohens_d": 0.365,
+        "improved": true,
+        "significant_0_05": true
+      },
+      {
+        "model": "Random Forest",
+        "n_weeks_paired": 45,
+        "rmse_set_a_leroy": 3.8719,
+        "rmse_set_b_full": 3.9233,
+        "rmse_reduction_pct": -1.33,
+        "wmape_set_a_pct": 45.16,
+        "wmape_set_b_pct": 44.92,
+        "wmape_gain_pp": 0.24,
+        "wilcoxon_p_weeks": 0.37003716844321843,
+        "ttest_p_weeks": 0.30843477358810717,
+        "cohens_d": -0.154,
+        "improved": false,
+        "significant_0_05": false
+      },
+      {
+        "model": "LightGBM",
+        "n_weeks_paired": 45,
+        "rmse_set_a_leroy": 3.9879,
+        "rmse_set_b_full": 4.0521,
+        "rmse_reduction_pct": -1.61,
+        "wmape_set_a_pct": 45.41,
+        "wmape_set_b_pct": 45.11,
+        "wmape_gain_pp": 0.29,
+        "wilcoxon_p_weeks": 0.040228857855368005,
+        "ttest_p_weeks": 0.14997251715272125,
+        "cohens_d": -0.218,
+        "improved": false,
+        "significant_0_05": true
+      },
+      {
+        "model": "MLP (Rede Neural)",
+        "n_weeks_paired": 45,
+        "rmse_set_a_leroy": 4.1763,
+        "rmse_set_b_full": 4.1413,
+        "rmse_reduction_pct": 0.84,
+        "wmape_set_a_pct": 47.08,
+        "wmape_set_b_pct": 47.05,
+        "wmape_gain_pp": 0.04,
+        "wilcoxon_p_weeks": 0.4397468534643849,
+        "ttest_p_weeks": 0.848192382835997,
+        "cohens_d": 0.029,
+        "improved": true,
+        "significant_0_05": false
+      },
+      {
+        "model": "XGBoost",
+        "n_weeks_paired": 45,
+        "rmse_set_a_leroy": 3.9843,
+        "rmse_set_b_full": 4.1491,
+        "rmse_reduction_pct": -4.14,
+        "wmape_set_a_pct": 45.46,
+        "wmape_set_b_pct": 45.84,
+        "wmape_gain_pp": -0.39,
+        "wilcoxon_p_weeks": 0.040228857855368005,
+        "ttest_p_weeks": 0.02556438967153054,
+        "cohens_d": -0.345,
+        "improved": false,
+        "significant_0_05": true
+      },
+      {
+        "model": "KNN Regressor",
+        "n_weeks_paired": 45,
+        "rmse_set_a_leroy": 4.2512,
+        "rmse_set_b_full": 4.4864,
+        "rmse_reduction_pct": -5.53,
+        "wmape_set_a_pct": 47.73,
+        "wmape_set_b_pct": 48.92,
+        "wmape_gain_pp": -1.18,
+        "wilcoxon_p_weeks": 0.000624070480341743,
+        "ttest_p_weeks": 0.022447719391947993,
+        "cohens_d": -0.353,
+        "improved": false,
+        "significant_0_05": true
+      },
+      {
+        "model": "Ridge (L2)",
+        "n_weeks_paired": 45,
+        "rmse_set_a_leroy": 3.8648,
+        "rmse_set_b_full": 4.6278,
+        "rmse_reduction_pct": -19.74,
+        "wmape_set_a_pct": 44.86,
+        "wmape_set_b_pct": 50.81,
+        "wmape_gain_pp": -5.95,
+        "wilcoxon_p_weeks": 0.025940782287591446,
+        "ttest_p_weeks": 0.024396684795415187,
+        "cohens_d": -0.347,
+        "improved": false,
+        "significant_0_05": true
+      },
+      {
+        "model": "Regressao Linear",
+        "n_weeks_paired": 45,
+        "rmse_set_a_leroy": 3.8698,
+        "rmse_set_b_full": 4.9474,
+        "rmse_reduction_pct": -27.85,
+        "wmape_set_a_pct": 44.9,
+        "wmape_set_b_pct": 53.46,
+        "wmape_gain_pp": -8.56,
+        "wilcoxon_p_weeks": 1.6303956613228365e-05,
+        "ttest_p_weeks": 0.0009296772392586414,
+        "cohens_d": -0.529,
+        "improved": false,
+        "significant_0_05": true
+      },
+      {
+        "model": "SVR (SVM-RBF)",
+        "n_weeks_paired": 45,
+        "rmse_set_a_leroy": 4.6494,
+        "rmse_set_b_full": 5.3838,
+        "rmse_reduction_pct": -15.79,
+        "wmape_set_a_pct": 49.38,
+        "wmape_set_b_pct": 53.35,
+        "wmape_gain_pp": -3.97,
+        "wilcoxon_p_weeks": 1.6439554428870906e-07,
+        "ttest_p_weeks": 4.3703645148025486e-07,
+        "cohens_d": -0.883,
+        "improved": false,
+        "significant_0_05": true
+      }
+    ],
+    "residuals_holdout": {
+      "mean": 0.2769,
+      "std": 3.9615,
+      "breusch_pagan_lm": 1417.6611,
+      "breusch_pagan_p": 3.0525329546039e-310,
+      "heteroscedastic_0_05": true,
+      "durbin_watson": 1.8494,
+      "shapiro_W": 0.6515,
+      "shapiro_p": 1.4068881303626832e-65,
+      "practical_implication": "Heterocedasticidade detectada (p < 0,05): confirma que a variancia do erro cresce com o giro do SKU — justificando erro condicional (quantis P10/P90 e sigma por SKU) no calculo do Trigger Level!"
+    }
+  },
+  "pilot": {
+    "dataset": "pilot",
+    "normality": {
+      "raw_skew": 2.876,
+      "raw_kurtosis": 13.155,
+      "raw_shapiro_W": 0.7388,
+      "raw_shapiro_p": 5.131673420154883e-62,
+      "raw_dagostino_stat": 5681.4,
+      "raw_dagostino_p": 0.0,
+      "log1p_skew": -0.409,
+      "log1p_shapiro_W": 0.9513,
+      "log1p_shapiro_p": 1.5439409177197347e-34,
+      "log1p_dagostino_stat": 521.74
+    },
+    "stationarity_adf": {
+      "raw_adf_stat": -2.0961,
+      "raw_p_value": 0.24607,
+      "raw_stationary_0_05": false,
+      "diff1_adf_stat": -14.4048,
+      "diff1_p_value": 0.0,
+      "diff1_stationary_0_05": true
+    },
+    "top_spearman_features": [
+      {
+        "feature": "units_ewm_12",
+        "spearman_r": 0.8231,
+        "spearman_p": 0.0,
+        "pearson_r": 0.775,
+        "pearson_p": 0.0
+      },
+      {
+        "feature": "units_ma_8",
+        "spearman_r": 0.819,
+        "spearman_p": 0.0,
+        "pearson_r": 0.7714,
+        "pearson_p": 0.0
+      },
+      {
+        "feature": "units_expanding_mean",
+        "spearman_r": 0.8189,
+        "spearman_p": 0.0,
+        "pearson_r": 0.7568,
+        "pearson_p": 0.0
+      },
+      {
+        "feature": "units_median_8",
+        "spearman_r": 0.8149,
+        "spearman_p": 0.0,
+        "pearson_r": 0.7649,
+        "pearson_p": 0.0
+      },
+      {
+        "feature": "units_ma_4",
+        "spearman_r": 0.8072,
+        "spearman_p": 0.0,
+        "pearson_r": 0.7612,
+        "pearson_p": 0.0
+      },
+      {
+        "feature": "units_ewm_3",
+        "spearman_r": 0.7998,
+        "spearman_p": 0.0,
+        "pearson_r": 0.7491,
+        "pearson_p": 0.0
+      },
+      {
+        "feature": "units_lag_1",
+        "spearman_r": 0.7226,
+        "spearman_p": 0.0,
+        "pearson_r": 0.663,
+        "pearson_p": 0.0
+      },
+      {
+        "feature": "units_lag_2",
+        "spearman_r": 0.7205,
+        "spearman_p": 0.0,
+        "pearson_r": 0.6565,
+        "pearson_p": 0.0
+      },
+      {
+        "feature": "units_lag_4",
+        "spearman_r": 0.7138,
+        "spearman_p": 0.0,
+        "pearson_r": 0.6472,
+        "pearson_p": 0.0
+      },
+      {
+        "feature": "late_delivery_rate",
+        "spearman_r": -0.7089,
+        "spearman_p": 0.0,
+        "pearson_r": -0.5024,
+        "pearson_p": 0.0
+      }
+    ],
+    "max_vif": [
+      {
+        "feature": "units_ma_4",
+        "vif": 19.41
+      },
+      {
+        "feature": "units_ma_8",
+        "vif": 16.54
+      },
+      {
+        "feature": "humidity_mean_pct",
+        "vif": 12.96
+      },
+      {
+        "feature": "drying_index",
+        "vif": 10.72
+      },
+      {
+        "feature": "units_lag_1",
+        "vif": 4.21
+      },
+      {
+        "feature": "precip_roll_4w",
+        "vif": 3.57
+      },
+      {
+        "feature": "precip_sum_mm",
+        "vif": 2.68
+      },
+      {
+        "feature": "lead_time_mean",
+        "vif": 2.19
+      }
+    ],
+    "friedman_set_b": {
+      "chi2": 60.5891,
+      "p_value": 1.0321449296323252e-09,
+      "k_models": 10,
+      "n_folds": 10,
+      "nemenyi_cd_0_05": 4.2841,
+      "champion_by_rmse": "Lasso (L1)",
+      "average_ranks": {
+        "Ridge (L2)": 2.7,
+        "Lasso (L1)": 3.1,
+        "Regressao Linear": 3.4,
+        "LightGBM": 3.8,
+        "Random Forest": 4.6,
+        "XGBoost": 5.5,
+        "SVR (SVM-RBF)": 5.7,
+        "KNN Regressor": 8.0,
+        "MLP (Rede Neural)": 8.2,
+        "Dummy (Mediana)": 10.0
+      }
+    },
+    "ablation_champion": {
+      "model": "Lasso (L1)",
+      "n_weeks_paired": 85,
+      "rmse_set_a_leroy": 18.0833,
+      "rmse_set_b_full": 17.2671,
+      "rmse_reduction_pct": 4.51,
+      "wmape_set_a_pct": 45.37,
+      "wmape_set_b_pct": 43.48,
+      "wmape_gain_pp": 1.89,
+      "wilcoxon_p_weeks": 6.17465705548937e-08,
+      "ttest_p_weeks": 7.565827517330072e-08,
+      "cohens_d": 0.639,
+      "improved": true,
+      "significant_0_05": true
+    },
+    "ablation_all": [
+      {
+        "model": "Lasso (L1)",
+        "n_weeks_paired": 85,
+        "rmse_set_a_leroy": 18.0833,
+        "rmse_set_b_full": 17.2671,
+        "rmse_reduction_pct": 4.51,
+        "wmape_set_a_pct": 45.37,
+        "wmape_set_b_pct": 43.48,
+        "wmape_gain_pp": 1.89,
+        "wilcoxon_p_weeks": 6.17465705548937e-08,
+        "ttest_p_weeks": 7.565827517330072e-08,
+        "cohens_d": 0.639,
+        "improved": true,
+        "significant_0_05": true
+      },
+      {
+        "model": "LightGBM",
+        "n_weeks_paired": 85,
+        "rmse_set_a_leroy": 17.6829,
+        "rmse_set_b_full": 17.3524,
+        "rmse_reduction_pct": 1.87,
+        "wmape_set_a_pct": 44.87,
+        "wmape_set_b_pct": 43.52,
+        "wmape_gain_pp": 1.35,
+        "wilcoxon_p_weeks": 0.003034092252958441,
+        "ttest_p_weeks": 0.00260396899946842,
+        "cohens_d": 0.337,
+        "improved": true,
+        "significant_0_05": true
+      },
+      {
+        "model": "Random Forest",
+        "n_weeks_paired": 85,
+        "rmse_set_a_leroy": 17.8182,
+        "rmse_set_b_full": 17.4606,
+        "rmse_reduction_pct": 2.01,
+        "wmape_set_a_pct": 45.05,
+        "wmape_set_b_pct": 43.93,
+        "wmape_gain_pp": 1.12,
+        "wilcoxon_p_weeks": 2.470840634871938e-05,
+        "ttest_p_weeks": 4.046091811503386e-05,
+        "cohens_d": 0.47,
+        "improved": true,
+        "significant_0_05": true
+      },
+      {
+        "model": "XGBoost",
+        "n_weeks_paired": 85,
+        "rmse_set_a_leroy": 17.776,
+        "rmse_set_b_full": 17.6237,
+        "rmse_reduction_pct": 0.86,
+        "wmape_set_a_pct": 45.14,
+        "wmape_set_b_pct": 44.02,
+        "wmape_gain_pp": 1.12,
+        "wilcoxon_p_weeks": 0.36787960815238907,
+        "ttest_p_weeks": 0.2892864213756173,
+        "cohens_d": 0.116,
+        "improved": true,
+        "significant_0_05": false
+      },
+      {
+        "model": "Ridge (L2)",
+        "n_weeks_paired": 85,
+        "rmse_set_a_leroy": 17.8958,
+        "rmse_set_b_full": 17.6496,
+        "rmse_reduction_pct": 1.38,
+        "wmape_set_a_pct": 45.23,
+        "wmape_set_b_pct": 44.23,
+        "wmape_gain_pp": 0.99,
+        "wilcoxon_p_weeks": 0.007569675688005289,
+        "ttest_p_weeks": 0.3525429677974436,
+        "cohens_d": 0.101,
+        "improved": true,
+        "significant_0_05": true
+      },
+      {
+        "model": "SVR (SVM-RBF)",
+        "n_weeks_paired": 85,
+        "rmse_set_a_leroy": 17.5106,
+        "rmse_set_b_full": 18.1004,
+        "rmse_reduction_pct": -3.37,
+        "wmape_set_a_pct": 44.74,
+        "wmape_set_b_pct": 45.23,
+        "wmape_gain_pp": -0.49,
+        "wilcoxon_p_weeks": 0.17365992896740834,
+        "ttest_p_weeks": 0.022091116892018352,
+        "cohens_d": -0.253,
+        "improved": false,
+        "significant_0_05": false
+      },
+      {
+        "model": "Regressao Linear",
+        "n_weeks_paired": 85,
+        "rmse_set_a_leroy": 17.8977,
+        "rmse_set_b_full": 18.2686,
+        "rmse_reduction_pct": -2.07,
+        "wmape_set_a_pct": 45.28,
+        "wmape_set_b_pct": 46.37,
+        "wmape_gain_pp": -1.1,
+        "wilcoxon_p_weeks": 0.03525327812458164,
+        "ttest_p_weeks": 0.41470117540540863,
+        "cohens_d": -0.089,
+        "improved": false,
+        "significant_0_05": true
+      },
+      {
+        "model": "KNN Regressor",
+        "n_weeks_paired": 85,
+        "rmse_set_a_leroy": 18.4946,
+        "rmse_set_b_full": 19.3018,
+        "rmse_reduction_pct": -4.36,
+        "wmape_set_a_pct": 46.91,
+        "wmape_set_b_pct": 47.98,
+        "wmape_gain_pp": -1.06,
+        "wilcoxon_p_weeks": 0.0001841413356036031,
+        "ttest_p_weeks": 4.474128656738538e-05,
+        "cohens_d": -0.467,
+        "improved": false,
+        "significant_0_05": true
+      },
+      {
+        "model": "MLP (Rede Neural)",
+        "n_weeks_paired": 85,
+        "rmse_set_a_leroy": 18.0144,
+        "rmse_set_b_full": 19.8427,
+        "rmse_reduction_pct": -10.15,
+        "wmape_set_a_pct": 45.75,
+        "wmape_set_b_pct": 49.64,
+        "wmape_gain_pp": -3.89,
+        "wilcoxon_p_weeks": 0.017449054503003106,
+        "ttest_p_weeks": 0.0008658060407613098,
+        "cohens_d": -0.375,
+        "improved": false,
+        "significant_0_05": true
+      }
+    ],
+    "residuals_holdout": {
+      "mean": 7.4626,
+      "std": 23.6209,
+      "breusch_pagan_lm": 95.2457,
+      "breusch_pagan_p": 1.681661237590203e-22,
+      "heteroscedastic_0_05": true,
+      "durbin_watson": 1.7292,
+      "shapiro_W": 0.7967,
+      "shapiro_p": 4.7046595851618545e-29,
+      "practical_implication": "Heterocedasticidade detectada (p < 0,05): confirma que a variancia do erro cresce com o giro do SKU — justificando erro condicional (quantis P10/P90 e sigma por SKU) no calculo do Trigger Level!"
+    }
+  }
+}

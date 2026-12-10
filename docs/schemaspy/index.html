@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Rende+ — SchemaSpy Docs</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;margin:2rem;background:#f8fafc;color:#0f172a}
+table{border-collapse:collapse;width:100%;background:#fff}th,td{border:1px solid #cbd5e1;padding:8px;font-size:13px}
+th{background:#0F3D5E;color:#fff}img{max-width:100%;border:1px solid #cbd5e1;border-radius:8px}</style></head>
+<body><h1>Rende+ — Documentação de Esquema Relacional (SchemaSpy)</h1>
+<p>Diagrama ER e dicionário gerados diretamente das chaves primárias e estrangeiras do banco relacional.</p>
+<img src="er_diagram.png" alt="Diagrama ER Rende+"/>
+<h2>Tabelas (7)</h2>
+<table><tr><th>Tabela</th><th>Registros</th><th>Colunas</th><th>Campos</th></tr><tr><td><b>dim_customers</b></td><td style='text-align:right'>99,441</td><td>5</td><td><code>customer_id</code> (TEXT), <code>customer_unique_id</code> (TEXT), <code>customer_zip_code_prefix</code> (INTEGER), <code>customer_city</code> (TEXT), <code>customer_state</code> (TEXT)</td></tr>
+<tr><td><b>dim_macro_monthly</b></td><td style='text-align:right'>131</td><td>4</td><td><code>year_month</code> (TEXT), <code>incc_di</code> (REAL), <code>ipca</code> (REAL), <code>selic</code> (REAL)</td></tr>
+<tr><td><b>dim_products</b></td><td style='text-align:right'>32,951</td><td>5</td><td><code>product_id</code> (TEXT), <code>product_category_name</code> (TEXT), <code>weight_kg</code> (REAL), <code>volume_liters</code> (REAL), <code>product_photos_qty</code> (REAL)</td></tr>
+<tr><td><b>dim_sellers</b></td><td style='text-align:right'>3,095</td><td>4</td><td><code>seller_id</code> (TEXT), <code>seller_zip_code_prefix</code> (INTEGER), <code>seller_city</code> (TEXT), <code>seller_state</code> (TEXT)</td></tr>
+<tr><td><b>dim_weather_daily</b></td><td style='text-align:right'>10,283</td><td>9</td><td><code>uf</code> (TEXT), <code>date</code> (TEXT), <code>temp_max_c</code> (REAL), <code>temp_min_c</code> (REAL), <code>temp_mean_c</code> (REAL), <code>temp_amplitude_c</code> (REAL), <code>precip_mm</code> (REAL), <code>humidity_pct</code> (REAL), <code>radiation_mj</code> (REAL)</td></tr>
+<tr><td><b>fact_order_items</b></td><td style='text-align:right'>112,101</td><td>6</td><td><code>order_id</code> (TEXT), <code>order_item_id</code> (INTEGER), <code>product_id</code> (TEXT), <code>seller_id</code> (TEXT), <code>price</code> (REAL), <code>freight_value</code> (REAL)</td></tr>
+<tr><td><b>fact_orders</b></td><td style='text-align:right'>98,202</td><td>6</td><td><code>order_id</code> (TEXT), <code>customer_id</code> (TEXT), <code>order_status</code> (TEXT), <code>order_purchase_timestamp</code> (TEXT), <code>lead_time_days</code> (REAL), <code>is_late</code> (REAL)</td></tr>
+</table>
+<p><i>Para gerar o portal Java completo no PostgreSQL: <code>docker compose --profile core --profile schemaspy up</code></i></p>
+</body></html>

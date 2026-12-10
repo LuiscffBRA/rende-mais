@@ -1,0 +1,109 @@
+{
+  "protocol": "FedAvg (compativel com Flower / flwr NumPyClient)",
+  "n_stores": 3,
+  "rounds": 18,
+  "raw_rows_shared": 0,
+  "bytes_per_store_per_round": 152,
+  "local_only_rmse": {
+    "Loja 1 — Natal Centro (Foco Decoracao/Premium)": 24.9093,
+    "Loja 2 — Macaiba (Piloto Familia · Obra Geral)": 24.4981,
+    "Loja 3 — Parnamirim (Foco Fachada/Impermeab.)": 26.2364
+  },
+  "local_only_mean_rmse": 25.2146,
+  "federated_final_rmse": 24.7019,
+  "centralized_oracle_rmse": 24.6457,
+  "gain_vs_local_mean_pct": 2.03,
+  "gap_to_centralized_rmse": 0.0562,
+  "history": [
+    {
+      "round": 1,
+      "federated_rmse": 36.5008,
+      "bytes_shared_per_store": 152
+    },
+    {
+      "round": 2,
+      "federated_rmse": 31.6025,
+      "bytes_shared_per_store": 152
+    },
+    {
+      "round": 3,
+      "federated_rmse": 29.0354,
+      "bytes_shared_per_store": 152
+    },
+    {
+      "round": 4,
+      "federated_rmse": 27.4524,
+      "bytes_shared_per_store": 152
+    },
+    {
+      "round": 5,
+      "federated_rmse": 26.4764,
+      "bytes_shared_per_store": 152
+    },
+    {
+      "round": 6,
+      "federated_rmse": 25.8729,
+      "bytes_shared_per_store": 152
+    },
+    {
+      "round": 7,
+      "federated_rmse": 25.4939,
+      "bytes_shared_per_store": 152
+    },
+    {
+      "round": 8,
+      "federated_rmse": 25.2507,
+      "bytes_shared_per_store": 152
+    },
+    {
+      "round": 9,
+      "federated_rmse": 25.0904,
+      "bytes_shared_per_store": 152
+    },
+    {
+      "round": 10,
+      "federated_rmse": 24.9817,
+      "bytes_shared_per_store": 152
+    },
+    {
+      "round": 11,
+      "federated_rmse": 24.9055,
+      "bytes_shared_per_store": 152
+    },
+    {
+      "round": 12,
+      "federated_rmse": 24.8505,
+      "bytes_shared_per_store": 152
+    },
+    {
+      "round": 13,
+      "federated_rmse": 24.8094,
+      "bytes_shared_per_store": 152
+    },
+    {
+      "round": 14,
+      "federated_rmse": 24.7778,
+      "bytes_shared_per_store": 152
+    },
+    {
+      "round": 15,
+      "federated_rmse": 24.7528,
+      "bytes_shared_per_store": 152
+    },
+    {
+      "round": 16,
+      "federated_rmse": 24.7326,
+      "bytes_shared_per_store": 152
+    },
+    {
+      "round": 17,
+      "federated_rmse": 24.7159,
+      "bytes_shared_per_store": 152
+    },
+    {
+      "round": 18,
+      "federated_rmse": 24.7019,
+      "bytes_shared_per_store": 152
+    }
+  ]
+}

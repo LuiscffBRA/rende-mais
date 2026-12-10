@@ -1,0 +1,7 @@
+{
+  "line_protocol_file": "C:\\Users\\Luis\\Desktop\\Ciencia de dados\\rende-mais\\data\\silver\\influx_demanda_clima.lp",
+  "points_generated": 1530,
+  "pushed_to_influxdb": false,
+  "influxdb_url": "http://localhost:8086",
+  "bucket": "demanda_clima"
+}

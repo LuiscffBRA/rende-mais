@@ -1,0 +1,214 @@
+services:
+  # ============================================================
+  # PROFILE: core (Arquitetura Medalhao + MLflow + Postgres)
+  # Comando: docker compose --profile core up -d
+  # ============================================================
+  minio:
+    image: minio/minio:latest
+    container_name: rendemais-minio
+    profiles: ["core", "all"]
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ACCESS_KEY:-rendemais}
+      MINIO_ROOT_PASSWORD: ${MINIO_SECRET_KEY:-rendemais123}
+    command: server /data --console-address ":9001"
+    volumes:
+      - minio_data:/data
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9000/minio/health/live"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+  minio-init:
+    image: minio/mc:latest
+    container_name: rendemais-minio-init
+    profiles: ["core", "all"]
+    depends_on:
+      - minio
+    entrypoint: >
+      /bin/sh -c "
+      sleep 5;
+      mc alias set local http://minio:9000 ${MINIO_ACCESS_KEY:-rendemais} ${MINIO_SECRET_KEY:-rendemais123};
+      mc mb -p local/bronze || true;
+      mc mb -p local/silver || true;
+      mc mb -p local/gold || true;
+      mc mb -p local/mlflow || true;
+      echo 'Buckets Medalhao (bronze/silver/gold/mlflow) prontos.';
+      "
+
+  postgres:
+    image: postgres:16-alpine
+    container_name: rendemais-postgres
+    profiles: ["core", "all"]
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-rendemais}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-rendemais123}
+      POSTGRES_DB: ${POSTGRES_DB:-rendemais}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-rendemais}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  mlflow:
+    image: ghcr.io/mlflow/mlflow:v2.16.2
+    container_name: rendemais-mlflow
+    profiles: ["core", "all"]
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./mlruns:/mlruns
+    command: >
+      mlflow server
+      --backend-store-uri sqlite:////mlruns/mlflow.db
+      --default-artifact-root /mlruns/artifacts
+      --host 0.0.0.0
+      --port 5000
+
+  schemaspy:
+    image: schemaspy/schemaspy:6.2.4
+    container_name: rendemais-schemaspy
+    profiles: ["schemaspy"]
+    depends_on:
+      - postgres
+    volumes:
+      - ./docs/schemaspy:/output
+    command: >
+      -t pgsql11
+      -host postgres
+      -port 5432
+      -db ${POSTGRES_DB:-rendemais}
+      -u ${POSTGRES_USER:-rendemais}
+      -p ${POSTGRES_PASSWORD:-rendemais123}
+      -s public
+      -vizjs
+
+  # ============================================================
+  # PROFILE: extras (InfluxDB, Qdrant, Neo4j, Elasticsearch)
+  # Comando: docker compose --profile core --profile extras up -d
+  # ============================================================
+  influxdb:
+    image: influxdb:2.7-alpine
+    container_name: rendemais-influxdb
+    profiles: ["extras", "all"]
+    ports:
+      - "8086:8086"
+    environment:
+      DOCKER_INFLUXDB_INIT_MODE: setup
+      DOCKER_INFLUXDB_INIT_USERNAME: admin
+      DOCKER_INFLUXDB_INIT_PASSWORD: rendemais123
+      DOCKER_INFLUXDB_INIT_ORG: ${INFLUXDB_ORG:-rendemais}
+      DOCKER_INFLUXDB_INIT_BUCKET: ${INFLUXDB_BUCKET:-demanda_clima}
+      DOCKER_INFLUXDB_INIT_ADMIN_TOKEN: ${INFLUXDB_TOKEN:-rendemais-super-token}
+    volumes:
+      - influx_data:/var/lib/influxdb2
+
+  qdrant:
+    image: qdrant/qdrant:v1.11.3
+    container_name: rendemais-qdrant
+    profiles: ["extras", "all"]
+    ports:
+      - "6333:6333"
+      - "6334:6334"
+    volumes:
+      - qdrant_data:/qdrant/storage
+
+  neo4j:
+    image: neo4j:5.23-community
+    container_name: rendemais-neo4j
+    profiles: ["extras", "all"]
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    environment:
+      NEO4J_AUTH: neo4j/rendemais123
+      NEO4J_PLUGINS: '["apoc"]'
+      NEO4J_server_memory_heap_initial__size: 512m
+      NEO4J_server_memory_heap_max__size: 1G
+    volumes:
+      - neo4j_data:/data
+
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.15.2
+    container_name: rendemais-elastic
+    profiles: ["extras", "all"]
+    ports:
+      - "9200:9200"
+    environment:
+      - discovery.type=single-node
+      - xpack.security.enabled=false
+      - "ES_JAVA_OPTS=-Xms512m -Xmx512m"
+    volumes:
+      - elastic_data:/usr/share/elasticsearch/data
+
+  # ============================================================
+  # PROFILE: enterprise (Apache Airflow + Apache Superset)
+  # Comando: docker compose --profile enterprise up -d
+  # ============================================================
+  airflow:
+    image: apache/airflow:2.10.2-python3.12
+    container_name: rendemais-airflow
+    profiles: ["enterprise"]
+    ports:
+      - "8081:8080"
+    environment:
+      AIRFLOW__CORE__EXECUTOR: SequentialExecutor
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__WEBSERVER__SECRET_KEY: rendemais-airflow-secret
+    volumes:
+      - ./airflow/dags:/opt/airflow/dags
+      - ./src:/opt/airflow/src
+      - ./data:/opt/airflow/data
+    command: standalone
+
+  superset:
+    image: apache/superset:4.0.2
+    container_name: rendemais-superset
+    profiles: ["enterprise"]
+    ports:
+      - "8088:8088"
+    environment:
+      SUPERSET_SECRET_KEY: rendemais-superset-secret
+    volumes:
+      - ./docs/powerbi_export:/app/data
+
+  # ============================================================
+  # PROFILE: governance (OpenMetadata — opcional, ~6 GB RAM)
+  # Ref: https://docs.open-metadata.org/latest/quick-start/local-docker-deployment
+  # ============================================================
+  openmetadata-server:
+    image: docker.getcollate.io/openmetadata/server:1.5.5
+    container_name: rendemais-openmetadata
+    profiles: ["governance"]
+    ports:
+      - "8585:8585"
+      - "8586:8586"
+    environment:
+      DB_DRIVER_CLASS: org.postgresql.Driver
+      DB_SCHEME: postgresql
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_USER: ${POSTGRES_USER:-rendemais}
+      DB_USER_PASSWORD: ${POSTGRES_PASSWORD:-rendemais123}
+      DB_DATABASE: ${POSTGRES_DB:-rendemais}
+      SEARCH_TYPE: elasticsearch
+      ELASTICSEARCH_HOST: elasticsearch
+      ELASTICSEARCH_PORT: 9200
+    depends_on:
+      - postgres
+      - elasticsearch
+
+volumes:
+  minio_data:
+  postgres_data:
+  influx_data:
+  qdrant_data:
+  neo4j_data:
+  elastic_data:

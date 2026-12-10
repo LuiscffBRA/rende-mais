@@ -1,0 +1,29 @@
+{
+  "events_streamed": 1788,
+  "top_skus_tracked": 12,
+  "shock_step": 1215,
+  "arf_online_mae_global": 31.416,
+  "arf_online_rmse_global": 48.1435,
+  "linear_online_mae_global": 161.5612,
+  "post_shock_mae_online": 41.768,
+  "post_shock_mae_static": 52.482,
+  "post_shock_gain_pct": 20.42,
+  "adwin_drifts_detected": 3,
+  "drift_events": [
+    {
+      "step": 543,
+      "week": "2024-12-09",
+      "sku": "ACE-004"
+    },
+    {
+      "step": 1119,
+      "week": "2025-11-10",
+      "sku": "ACE-004"
+    },
+    {
+      "step": 1759,
+      "week": "2026-11-16",
+      "sku": "MAS-005"
+    }
+  ]
+}

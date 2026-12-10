@@ -1,0 +1,11 @@
+{
+  "status": "SIMULATED_PILOT_WITH_REAL_WEATHER_AND_BCB",
+  "skus": 60,
+  "weeks": 153,
+  "sales_rows": 9180,
+  "basket_orders": 2500,
+  "basket_rows": 11309,
+  "total_simulated_revenue_brl": 27954456.88,
+  "climate_source": "REAL Open-Meteo Archive Natal/RN (2024-2026)",
+  "macro_source": "REAL Banco Central SGS (INCC-DI 192, IPCA 433, Selic 4189)"
+}

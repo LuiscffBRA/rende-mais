@@ -1,0 +1,31 @@
+antecedent_sku,antecedent_name,consequent_sku,consequent_name,support,confidence,lift
+BAS-001,Base A Tintometrica Fosco 18L,ACE-007,Desempenadeira Aco Lisa 12x25cm,0.0436,0.8321,15.6402
+ACE-007,Desempenadeira Aco Lisa 12x25cm,BAS-001,Base A Tintometrica Fosco 18L,0.0436,0.8195,15.6402
+ACE-009,Extensor Telescopico 3m Aluminio,MAS-002,Suvinil Massa Acrilica Exterior 25kg,0.0484,0.8176,13.2722
+MAS-002,Suvinil Massa Acrilica Exterior 25kg,ACE-009,Extensor Telescopico 3m Aluminio,0.0484,0.7857,13.2722
+TIN-008,Suvinil Protecao Total Fachada Branco 18L,MAS-002,Suvinil Massa Acrilica Exterior 25kg,0.0492,0.8146,13.2235
+MAS-002,Suvinil Massa Acrilica Exterior 25kg,TIN-008,Suvinil Protecao Total Fachada Branco 18L,0.0492,0.7987,13.2235
+ACE-009,Extensor Telescopico 3m Aluminio,TIN-008,Suvinil Protecao Total Fachada Branco 18L,0.0468,0.7905,13.0884
+TIN-008,Suvinil Protecao Total Fachada Branco 18L,ACE-009,Extensor Telescopico 3m Aluminio,0.0468,0.7748,13.0884
+IMP-001,Vedacit Vedapren Parede Branco 18kg,IMP-002,Vedacit Vedapren Fast Manta Liquida 18kg,0.0612,0.7927,9.133
+IMP-002,Vedacit Vedapren Fast Manta Liquida 18kg,IMP-001,Vedacit Vedapren Parede Branco 18kg,0.0612,0.7051,9.133
+ESM-001,"Coralit Esmalte Sintetico Branco 3,6L",SOL-001,Aguarras Mineral 900ml,0.0652,0.7837,6.5964
+SOL-001,Aguarras Mineral 900ml,ESM-001,"Coralit Esmalte Sintetico Branco 3,6L",0.0652,0.5488,6.5964
+TIN-011,"Suvinil Fosco Completo Branco Neve 3,6L",MAS-005,"Massa Corrida Galao 5,8kg",0.0924,0.7674,6.4167
+MAS-005,"Massa Corrida Galao 5,8kg",TIN-011,"Suvinil Fosco Completo Branco Neve 3,6L",0.0924,0.7726,6.4167
+ACE-009,Extensor Telescopico 3m Aluminio,MAS-004,Coral Fundo Preparador de Paredes 18L,0.048,0.8108,5.6779
+MAS-004,Coral Fundo Preparador de Paredes 18L,ACE-009,Extensor Telescopico 3m Aluminio,0.048,0.3361,5.6779
+IMP-001,Vedacit Vedapren Parede Branco 18kg,MAS-004,Coral Fundo Preparador de Paredes 18L,0.0612,0.7927,5.5514
+MAS-004,Coral Fundo Preparador de Paredes 18L,IMP-001,Vedacit Vedapren Parede Branco 18kg,0.0612,0.4286,5.5514
+MAS-004,Coral Fundo Preparador de Paredes 18L,TIN-008,Suvinil Protecao Total Fachada Branco 18L,0.0468,0.3277,5.426
+TIN-008,Suvinil Protecao Total Fachada Branco 18L,MAS-004,Coral Fundo Preparador de Paredes 18L,0.0468,0.7748,5.426
+IMP-002,Vedacit Vedapren Fast Manta Liquida 18kg,MAS-004,Coral Fundo Preparador de Paredes 18L,0.0672,0.7742,5.4215
+MAS-004,Coral Fundo Preparador de Paredes 18L,IMP-002,Vedacit Vedapren Fast Manta Liquida 18kg,0.0672,0.4706,5.4215
+MAS-004,Coral Fundo Preparador de Paredes 18L,MAS-002,Suvinil Massa Acrilica Exterior 25kg,0.0472,0.3305,5.3658
+MAS-002,Suvinil Massa Acrilica Exterior 25kg,MAS-004,Coral Fundo Preparador de Paredes 18L,0.0472,0.7662,5.3658
+TIN-004,Coral Rende Muito Branco Fosco 18L,ACE-002,Cabo Suporte Gaiola Rolo 23cm,0.138,0.8118,4.6228
+ACE-002,Cabo Suporte Gaiola Rolo 23cm,TIN-004,Coral Rende Muito Branco Fosco 18L,0.138,0.7859,4.6228
+MAS-002,Suvinil Massa Acrilica Exterior 25kg,ACE-006,Lona Plastica Preta Protecao 4x5m,0.0504,0.8182,4.4856
+ACE-006,Lona Plastica Preta Protecao 4x5m,MAS-002,Suvinil Massa Acrilica Exterior 25kg,0.0504,0.2763,4.4856
+ACE-009,Extensor Telescopico 3m Aluminio,ACE-006,Lona Plastica Preta Protecao 4x5m,0.0476,0.8041,4.4082
+ACE-006,Lona Plastica Preta Protecao 4x5m,ACE-009,Extensor Telescopico 3m Aluminio,0.0476,0.261,4.4082
